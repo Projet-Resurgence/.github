@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://projet-resurgence.fr/images/banner.webp">
-  <source media="(prefers-color-scheme: light)" srcset="https://projet-resurgence.fr/images/banner.webp">
-  <img alt="Projet Résurgence — Bannière" src="https://projet-resurgence.fr/images/banner.jpg" width="100%">
-</picture>
+<!-- banner.webp est servi en application/octet-stream : le proxy d'images
+     de GitHub le refuse. Le .jpg est servi en image/jpeg. -->
+<img alt="Projet Résurgence — Bannière" src="https://projet-resurgence.fr/images/banner.jpg" width="100%">
 
 <div align="center">
 
