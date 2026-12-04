@@ -67,8 +67,6 @@ ProjetResurgence/
 ├── PR_API/              # Main REST API (Flask, 37 controllers)
 ├── PAPA/                # Admin panel (Flask + Bootstrap)
 ├── Game-Dashboard/      # Player dashboard (Flask + Jinja2)
-├── TechPanel/           # Technology creation (Flask + Jinja2)
-├── WebCalculator/       # Economy calculator (Flask + Jinja2)
 ├── Kanbanizer/          # GitHub Kanban board (Flask)
 ├── OnlineMap/           # Interactive map (React + Vite)
 ├── LLM_api/             # AI chat wrapper (Flask + llama.cpp)
@@ -121,7 +119,7 @@ We follow [Conventional Commits](https://www.conventionalcommits.org/):
 feat(pr-api): add country debt management endpoint
 fix(game-dashboard): correct unit visibility in summary
 docs(readme): update architecture diagram
-refactor(techpanel): extract image upload logic
+refactor(game-dashboard): extract image upload logic
 test(common): add DTO validation tests
 chore(docker): update nginx config for new subdomain
 ```
