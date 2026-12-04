@@ -1,0 +1,2166 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-04T14:40+00:00",
+ "organisation": "Projet Résurgence",
+ "repositories": {
+  "total": 27,
+  "active": 25,
+  "legacy": 2,
+  "archived": 0,
+  "public": 4
+ },
+ "code": {
+  "active_lines": 542094,
+  "legacy_lines": 0,
+  "comment_lines": 35120,
+  "doc_lines": 51504,
+  "files": 2941,
+  "languages": [
+   {
+    "name": "Python",
+    "lines": 302605,
+    "slot": 0,
+    "share": 0.558215
+   },
+   {
+    "name": "JavaScript",
+    "lines": 113104,
+    "slot": 1,
+    "share": 0.20864278
+   },
+   {
+    "name": "CSS",
+    "lines": 38544,
+    "slot": 3,
+    "share": 0.07110206
+   },
+   {
+    "name": "HTML",
+    "lines": 24882,
+    "slot": 2,
+    "share": 0.04589979
+   },
+   {
+    "name": "TSX",
+    "lines": 23857,
+    "slot": 4,
+    "share": 0.04400897
+   },
+   {
+    "name": "TypeScript",
+    "lines": 13393,
+    "slot": 5,
+    "share": 0.02470605
+   },
+   {
+    "name": "JSX",
+    "lines": 9065,
+    "slot": 6,
+    "share": 0.01672219
+   },
+   {
+    "name": "Shell",
+    "lines": 8015,
+    "slot": 7,
+    "share": 0.01478526
+   },
+   {
+    "name": "SQL",
+    "lines": 5403,
+    "slot": null,
+    "share": 0.00996691
+   },
+   {
+    "name": "Kotlin",
+    "lines": 1474,
+    "slot": null,
+    "share": 0.00271909
+   },
+   {
+    "name": "Dockerfile",
+    "lines": 613,
+    "slot": null,
+    "share": 0.0011308
+   },
+   {
+    "name": "C++",
+    "lines": 497,
+    "slot": null,
+    "share": 0.00091682
+   },
+   {
+    "name": "BASH",
+    "lines": 417,
+    "slot": null,
+    "share": 0.00076924
+   },
+   {
+    "name": "Batch",
+    "lines": 73,
+    "slot": null,
+    "share": 0.00013466
+   },
+   {
+    "name": "Makefile",
+    "lines": 65,
+    "slot": null,
+    "share": 0.00011991
+   },
+   {
+    "name": "Vue",
+    "lines": 32,
+    "slot": null,
+    "share": 5.903e-05
+   },
+   {
+    "name": "CMake",
+    "lines": 30,
+    "slot": null,
+    "share": 5.534e-05
+   },
+   {
+    "name": "PowerShell",
+    "lines": 25,
+    "slot": null,
+    "share": 4.612e-05
+   }
+  ],
+  "language_count": 18,
+  "excluded_copies": 113,
+  "excluded_generated": 10
+ },
+ "components": [
+  {
+   "label": "Infrastructure & orchestration",
+   "kind": "infra",
+   "kind_label": "Infrastructure",
+   "lines": 168202,
+   "status": "active"
+  },
+  {
+   "label": "API de jeu",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 85955,
+   "status": "active"
+  },
+  {
+   "label": "Tableau de bord joueur",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 57717,
+   "status": "active"
+  },
+  {
+   "label": "FootSim",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 36655,
+   "status": "active"
+  },
+  {
+   "label": "Administration",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 25617,
+   "status": "active"
+  },
+  {
+   "label": "Atelier technologique",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 21766,
+   "status": "active"
+  },
+  {
+   "label": "Bibliothèque commune",
+   "kind": "library",
+   "kind_label": "Bibliothèque",
+   "lines": 20376,
+   "status": "active"
+  },
+  {
+   "label": "Carte interactive",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 19883,
+   "status": "active"
+  },
+  {
+   "label": "Site public",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 18288,
+   "status": "active"
+  },
+  {
+   "label": "Bot C.L.E.A",
+   "kind": "bot",
+   "kind_label": "Bot Discord",
+   "lines": 17093,
+   "status": "active"
+  },
+  {
+   "label": "Bot M.A.R.C",
+   "kind": "bot",
+   "kind_label": "Bot Discord",
+   "lines": 14851,
+   "status": "active"
+  },
+  {
+   "label": "Éditeur RP",
+   "kind": "library",
+   "kind_label": "Bibliothèque",
+   "lines": 11427,
+   "status": "active"
+  },
+  {
+   "label": "Kanban",
+   "kind": "tool",
+   "kind_label": "Outil",
+   "lines": 10588,
+   "status": "active"
+  },
+  {
+   "label": "Moteur vidéo",
+   "kind": "tool",
+   "kind_label": "Outil",
+   "lines": 8762,
+   "status": "active"
+  },
+  {
+   "label": "Authentification",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 5338,
+   "status": "active"
+  },
+  {
+   "label": "Catalogue militaire",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 4430,
+   "status": "active"
+  },
+  {
+   "label": "Assistant IA",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 3941,
+   "status": "active"
+  },
+  {
+   "label": "Collecteur de statistiques",
+   "kind": "tool",
+   "kind_label": "Outil",
+   "lines": 3377,
+   "status": "active"
+  },
+  {
+   "label": "Calculateur",
+   "kind": "service",
+   "kind_label": "Service",
+   "lines": 2900,
+   "status": "active"
+  },
+  {
+   "label": "Navigation inter-sites",
+   "kind": "library",
+   "kind_label": "Bibliothèque",
+   "lines": 2218,
+   "status": "active"
+  },
+  {
+   "label": "Portail de documentation",
+   "kind": "tool",
+   "kind_label": "Outil",
+   "lines": 1832,
+   "status": "active"
+  },
+  {
+   "label": "Moteur cartographique",
+   "kind": "library",
+   "kind_label": "Bibliothèque",
+   "lines": 527,
+   "status": "active"
+  },
+  {
+   "label": "Kit d'agents",
+   "kind": "tool",
+   "kind_label": "Outil",
+   "lines": 351,
+   "status": "active"
+  }
+ ],
+ "anatomy": {
+  "categories": [
+   {
+    "label": "Backend et API",
+    "description": "API de jeu, services web côté serveur, relais",
+    "lines": 105455,
+    "share": 0.19453268,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 105455
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 4601
+     },
+     {
+      "month": "2026-01",
+      "lines": 4950
+     },
+     {
+      "month": "2026-02",
+      "lines": 23208
+     },
+     {
+      "month": "2026-03",
+      "lines": 23302
+     },
+     {
+      "month": "2026-04",
+      "lines": 27556
+     },
+     {
+      "month": "2026-05",
+      "lines": 41277
+     },
+     {
+      "month": "2026-06",
+      "lines": 49658
+     },
+     {
+      "month": "2026-07",
+      "lines": 61859
+     },
+     {
+      "month": "2026-08",
+      "lines": 69603
+     },
+     {
+      "month": "2026-09",
+      "lines": 82700
+     },
+     {
+      "month": "2026-10",
+      "lines": 86368
+     },
+     {
+      "month": "2026-11",
+      "lines": 94722
+     },
+     {
+      "month": "2026-12",
+      "lines": 105455
+     }
+    ]
+   },
+   {
+    "label": "Interfaces web",
+    "description": "pages, composants, styles et scripts des sites",
+    "lines": 138088,
+    "share": 0.25473073,
+    "languages": [
+     {
+      "name": "JavaScript",
+      "lines": 56298
+     },
+     {
+      "name": "CSS",
+      "lines": 26043
+     },
+     {
+      "name": "TSX",
+      "lines": 23551
+     },
+     {
+      "name": "HTML",
+      "lines": 21450
+     },
+     {
+      "name": "TypeScript",
+      "lines": 10746
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 25488
+     },
+     {
+      "month": "2026-01",
+      "lines": 25488
+     },
+     {
+      "month": "2026-02",
+      "lines": 29476
+     },
+     {
+      "month": "2026-03",
+      "lines": 29476
+     },
+     {
+      "month": "2026-04",
+      "lines": 36131
+     },
+     {
+      "month": "2026-05",
+      "lines": 49968
+     },
+     {
+      "month": "2026-06",
+      "lines": 82735
+     },
+     {
+      "month": "2026-07",
+      "lines": 99419
+     },
+     {
+      "month": "2026-08",
+      "lines": 103544
+     },
+     {
+      "month": "2026-09",
+      "lines": 131574
+     },
+     {
+      "month": "2026-10",
+      "lines": 135492
+     },
+     {
+      "month": "2026-11",
+      "lines": 136016
+     },
+     {
+      "month": "2026-12",
+      "lines": 138088
+     }
+    ]
+   },
+   {
+    "label": "Applications desktop et mobile",
+    "description": "client natif de bureau et Android",
+    "lines": 16492,
+    "share": 0.03042277,
+    "languages": [
+     {
+      "name": "JavaScript",
+      "lines": 14052
+     },
+     {
+      "name": "Kotlin",
+      "lines": 1122
+     },
+     {
+      "name": "Shell",
+      "lines": 554
+     },
+     {
+      "name": "TypeScript",
+      "lines": 393
+     },
+     {
+      "name": "CSS",
+      "lines": 161
+     },
+     {
+      "name": "Python",
+      "lines": 107
+     },
+     {
+      "name": "Batch",
+      "lines": 73
+     },
+     {
+      "name": "PowerShell",
+      "lines": 25
+     },
+     {
+      "name": "HTML",
+      "lines": 5
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 0
+     },
+     {
+      "month": "2026-01",
+      "lines": 0
+     },
+     {
+      "month": "2026-02",
+      "lines": 0
+     },
+     {
+      "month": "2026-03",
+      "lines": 0
+     },
+     {
+      "month": "2026-04",
+      "lines": 0
+     },
+     {
+      "month": "2026-05",
+      "lines": 0
+     },
+     {
+      "month": "2026-06",
+      "lines": 0
+     },
+     {
+      "month": "2026-07",
+      "lines": 0
+     },
+     {
+      "month": "2026-08",
+      "lines": 0
+     },
+     {
+      "month": "2026-09",
+      "lines": 2297
+     },
+     {
+      "month": "2026-10",
+      "lines": 2284
+     },
+     {
+      "month": "2026-11",
+      "lines": 16450
+     },
+     {
+      "month": "2026-12",
+      "lines": 16492
+     }
+    ]
+   },
+   {
+    "label": "Bots Discord",
+    "description": "C.L.E.A et M.A.R.C",
+    "lines": 31798,
+    "share": 0.05865772,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 31619
+     },
+     {
+      "name": "Shell",
+      "lines": 83
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 59
+     },
+     {
+      "name": "Makefile",
+      "lines": 37
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 24381
+     },
+     {
+      "month": "2026-01",
+      "lines": 25733
+     },
+     {
+      "month": "2026-02",
+      "lines": 27589
+     },
+     {
+      "month": "2026-03",
+      "lines": 28301
+     },
+     {
+      "month": "2026-04",
+      "lines": 28638
+     },
+     {
+      "month": "2026-05",
+      "lines": 30121
+     },
+     {
+      "month": "2026-06",
+      "lines": 31371
+     },
+     {
+      "month": "2026-07",
+      "lines": 31584
+     },
+     {
+      "month": "2026-08",
+      "lines": 31815
+     },
+     {
+      "month": "2026-09",
+      "lines": 31744
+     },
+     {
+      "month": "2026-10",
+      "lines": 31651
+     },
+     {
+      "month": "2026-11",
+      "lines": 31780
+     },
+     {
+      "month": "2026-12",
+      "lines": 31798
+     }
+    ]
+   },
+   {
+    "label": "Cartographie",
+    "description": "moteur, carte interactive, génération géographique",
+    "lines": 24741,
+    "share": 0.04563969,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 9685
+     },
+     {
+      "name": "JSX",
+      "lines": 9065
+     },
+     {
+      "name": "CSS",
+      "lines": 3029
+     },
+     {
+      "name": "JavaScript",
+      "lines": 2021
+     },
+     {
+      "name": "C++",
+      "lines": 497
+     },
+     {
+      "name": "Shell",
+      "lines": 290
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 62
+     },
+     {
+      "name": "HTML",
+      "lines": 62
+     },
+     {
+      "name": "CMake",
+      "lines": 30
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 4062
+     },
+     {
+      "month": "2026-01",
+      "lines": 4281
+     },
+     {
+      "month": "2026-02",
+      "lines": 4521
+     },
+     {
+      "month": "2026-03",
+      "lines": 4605
+     },
+     {
+      "month": "2026-04",
+      "lines": 4644
+     },
+     {
+      "month": "2026-05",
+      "lines": 5810
+     },
+     {
+      "month": "2026-06",
+      "lines": 6711
+     },
+     {
+      "month": "2026-07",
+      "lines": 14516
+     },
+     {
+      "month": "2026-08",
+      "lines": 14788
+     },
+     {
+      "month": "2026-09",
+      "lines": 17557
+     },
+     {
+      "month": "2026-10",
+      "lines": 24724
+     },
+     {
+      "month": "2026-11",
+      "lines": 24741
+     },
+     {
+      "month": "2026-12",
+      "lines": 24741
+     }
+    ]
+   },
+   {
+    "label": "Données et migrations",
+    "description": "modèles, schémas, migrations, SQL",
+    "lines": 30503,
+    "share": 0.05626884,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 24604
+     },
+     {
+      "name": "SQL",
+      "lines": 5403
+     },
+     {
+      "name": "Shell",
+      "lines": 480
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 16
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 8959
+     },
+     {
+      "month": "2026-01",
+      "lines": 14123
+     },
+     {
+      "month": "2026-02",
+      "lines": 12722
+     },
+     {
+      "month": "2026-03",
+      "lines": 12737
+     },
+     {
+      "month": "2026-04",
+      "lines": 12174
+     },
+     {
+      "month": "2026-05",
+      "lines": 13531
+     },
+     {
+      "month": "2026-06",
+      "lines": 14919
+     },
+     {
+      "month": "2026-07",
+      "lines": 19365
+     },
+     {
+      "month": "2026-08",
+      "lines": 23405
+     },
+     {
+      "month": "2026-09",
+      "lines": 26725
+     },
+     {
+      "month": "2026-10",
+      "lines": 27921
+     },
+     {
+      "month": "2026-11",
+      "lines": 29413
+     },
+     {
+      "month": "2026-12",
+      "lines": 30503
+     }
+    ]
+   },
+   {
+    "label": "Bibliothèques partagées",
+    "description": "code commun, éditeur, design system",
+    "lines": 24139,
+    "share": 0.04452918,
+    "languages": [
+     {
+      "name": "JavaScript",
+      "lines": 10498
+     },
+     {
+      "name": "Python",
+      "lines": 8371
+     },
+     {
+      "name": "CSS",
+      "lines": 4918
+     },
+     {
+      "name": "HTML",
+      "lines": 352
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 5807
+     },
+     {
+      "month": "2026-01",
+      "lines": 11479
+     },
+     {
+      "month": "2026-02",
+      "lines": 11944
+     },
+     {
+      "month": "2026-03",
+      "lines": 11944
+     },
+     {
+      "month": "2026-04",
+      "lines": 12305
+     },
+     {
+      "month": "2026-05",
+      "lines": 12879
+     },
+     {
+      "month": "2026-06",
+      "lines": 13146
+     },
+     {
+      "month": "2026-07",
+      "lines": 19715
+     },
+     {
+      "month": "2026-08",
+      "lines": 23721
+     },
+     {
+      "month": "2026-09",
+      "lines": 23839
+     },
+     {
+      "month": "2026-10",
+      "lines": 23960
+     },
+     {
+      "month": "2026-11",
+      "lines": 23992
+     },
+     {
+      "month": "2026-12",
+      "lines": 24139
+     }
+    ]
+   },
+   {
+    "label": "Infrastructure, CI/CD et déploiement",
+    "description": "conteneurs, frontal, publication, exploitation",
+    "lines": 15135,
+    "share": 0.02791951,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 9009
+     },
+     {
+      "name": "Shell",
+      "lines": 4553
+     },
+     {
+      "name": "JavaScript",
+      "lines": 607
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 455
+     },
+     {
+      "name": "BASH",
+      "lines": 417
+     },
+     {
+      "name": "TypeScript",
+      "lines": 66
+     },
+     {
+      "name": "Makefile",
+      "lines": 28
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 634
+     },
+     {
+      "month": "2026-01",
+      "lines": 707
+     },
+     {
+      "month": "2026-02",
+      "lines": 1103
+     },
+     {
+      "month": "2026-03",
+      "lines": 1103
+     },
+     {
+      "month": "2026-04",
+      "lines": 1686
+     },
+     {
+      "month": "2026-05",
+      "lines": 2786
+     },
+     {
+      "month": "2026-06",
+      "lines": 3046
+     },
+     {
+      "month": "2026-07",
+      "lines": 3656
+     },
+     {
+      "month": "2026-08",
+      "lines": 3901
+     },
+     {
+      "month": "2026-09",
+      "lines": 10078
+     },
+     {
+      "month": "2026-10",
+      "lines": 11417
+     },
+     {
+      "month": "2026-11",
+      "lines": 13292
+     },
+     {
+      "month": "2026-12",
+      "lines": 15135
+     }
+    ]
+   },
+   {
+    "label": "Tests et qualité",
+    "description": "unitaires, fonctionnels, intégration, navigateur",
+    "lines": 113720,
+    "share": 0.20977912,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 88596
+     },
+     {
+      "name": "JavaScript",
+      "lines": 21341
+     },
+     {
+      "name": "TypeScript",
+      "lines": 1823
+     },
+     {
+      "name": "Shell",
+      "lines": 1148
+     },
+     {
+      "name": "HTML",
+      "lines": 439
+     },
+     {
+      "name": "Kotlin",
+      "lines": 352
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 21
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 2307
+     },
+     {
+      "month": "2026-01",
+      "lines": 2378
+     },
+     {
+      "month": "2026-02",
+      "lines": 2570
+     },
+     {
+      "month": "2026-03",
+      "lines": 2570
+     },
+     {
+      "month": "2026-04",
+      "lines": 2689
+     },
+     {
+      "month": "2026-05",
+      "lines": 2734
+     },
+     {
+      "month": "2026-06",
+      "lines": 2775
+     },
+     {
+      "month": "2026-07",
+      "lines": 4743
+     },
+     {
+      "month": "2026-08",
+      "lines": 34756
+     },
+     {
+      "month": "2026-09",
+      "lines": 62788
+     },
+     {
+      "month": "2026-10",
+      "lines": 83269
+     },
+     {
+      "month": "2026-11",
+      "lines": 102853
+     },
+     {
+      "month": "2026-12",
+      "lines": 113720
+     }
+    ]
+   },
+   {
+    "label": "Outillage de développement",
+    "description": "plateforme interne, audits, scripts, vidéo",
+    "lines": 42023,
+    "share": 0.07751977,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 25159
+     },
+     {
+      "name": "JavaScript",
+      "lines": 8287
+     },
+     {
+      "name": "CSS",
+      "lines": 4393
+     },
+     {
+      "name": "HTML",
+      "lines": 2574
+     },
+     {
+      "name": "Shell",
+      "lines": 907
+     },
+     {
+      "name": "TypeScript",
+      "lines": 365
+     },
+     {
+      "name": "TSX",
+      "lines": 306
+     },
+     {
+      "name": "Vue",
+      "lines": 32
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 9210
+     },
+     {
+      "month": "2026-01",
+      "lines": 9210
+     },
+     {
+      "month": "2026-02",
+      "lines": 9210
+     },
+     {
+      "month": "2026-03",
+      "lines": 9210
+     },
+     {
+      "month": "2026-04",
+      "lines": 9353
+     },
+     {
+      "month": "2026-05",
+      "lines": 12489
+     },
+     {
+      "month": "2026-06",
+      "lines": 13539
+     },
+     {
+      "month": "2026-07",
+      "lines": 13559
+     },
+     {
+      "month": "2026-08",
+      "lines": 22543
+     },
+     {
+      "month": "2026-09",
+      "lines": 19542
+     },
+     {
+      "month": "2026-10",
+      "lines": 27105
+     },
+     {
+      "month": "2026-11",
+      "lines": 35767
+     },
+     {
+      "month": "2026-12",
+      "lines": 42023
+     }
+    ]
+   }
+  ],
+  "tags": [
+   {
+    "label": "IAM, sécurité et confidentialité",
+    "description": "authentification, rôles, pare-feu applicatif, consentement, effacement",
+    "lines": 23872,
+    "share": 0.04403664,
+    "languages": [
+     {
+      "name": "Python",
+      "lines": 20588
+     },
+     {
+      "name": "CSS",
+      "lines": 1323
+     },
+     {
+      "name": "JavaScript",
+      "lines": 714
+     },
+     {
+      "name": "HTML",
+      "lines": 644
+     },
+     {
+      "name": "SQL",
+      "lines": 186
+     },
+     {
+      "name": "Shell",
+      "lines": 162
+     },
+     {
+      "name": "TypeScript",
+      "lines": 100
+     },
+     {
+      "name": "TSX",
+      "lines": 82
+     },
+     {
+      "name": "Dockerfile",
+      "lines": 41
+     },
+     {
+      "name": "Vue",
+      "lines": 32
+     }
+    ],
+    "trend": [
+     {
+      "month": "2025-12",
+      "lines": 1719
+     },
+     {
+      "month": "2026-01",
+      "lines": 3378
+     },
+     {
+      "month": "2026-02",
+      "lines": 5693
+     },
+     {
+      "month": "2026-03",
+      "lines": 5693
+     },
+     {
+      "month": "2026-04",
+      "lines": 6322
+     },
+     {
+      "month": "2026-05",
+      "lines": 7751
+     },
+     {
+      "month": "2026-06",
+      "lines": 7888
+     },
+     {
+      "month": "2026-07",
+      "lines": 8049
+     },
+     {
+      "month": "2026-08",
+      "lines": 9310
+     },
+     {
+      "month": "2026-09",
+      "lines": 12281
+     },
+     {
+      "month": "2026-10",
+      "lines": 13480
+     },
+     {
+      "month": "2026-11",
+      "lines": 18341
+     },
+     {
+      "month": "2026-12",
+      "lines": 23872
+     }
+    ]
+   }
+  ]
+ },
+ "data": {
+  "code_reference": {
+   "lines": 542094,
+   "files": 2941
+  },
+  "classes": [
+   {
+    "id": "config",
+    "label": "Configuration maintenue",
+    "files": 210,
+    "bytes": 1050363,
+    "lines": 30033,
+    "formats": [
+     {
+      "name": "YAML",
+      "files": 69,
+      "bytes": 365849,
+      "lines": 8756
+     },
+     {
+      "name": "JSON (configuration)",
+      "files": 50,
+      "bytes": 334110,
+      "lines": 14179
+     },
+     {
+      "name": "INI / CFG",
+      "files": 49,
+      "bytes": 228375,
+      "lines": 4846
+     },
+     {
+      "name": "Environnement (exemples)",
+      "files": 25,
+      "bytes": 61366,
+      "lines": 1017
+     },
+     {
+      "name": "Gabarits de configuration",
+      "files": 2,
+      "bytes": 36348,
+      "lines": 704
+     },
+     {
+      "name": "TOML",
+      "files": 3,
+      "bytes": 12070,
+      "lines": 331
+     },
+     {
+      "name": "Gradle",
+      "files": 4,
+      "bytes": 7683,
+      "lines": 132
+     },
+     {
+      "name": "XML (configuration)",
+      "files": 8,
+      "bytes": 4562,
+      "lines": 68
+     }
+    ],
+    "bytes_year_ago": 18498
+   },
+   {
+    "id": "data",
+    "label": "Données structurées maintenues",
+    "files": 338,
+    "bytes": 33055229,
+    "lines": 1358797,
+    "formats": [
+     {
+      "name": "JSON",
+      "files": 314,
+      "bytes": 32202292,
+      "lines": 1347605
+     },
+     {
+      "name": "CSV / TSV",
+      "files": 19,
+      "bytes": 626336,
+      "lines": 5943
+     },
+     {
+      "name": "SQL",
+      "files": 2,
+      "bytes": 223184,
+      "lines": 5150
+     },
+     {
+      "name": "XML",
+      "files": 3,
+      "bytes": 3417,
+      "lines": 99
+     }
+    ],
+    "bytes_year_ago": 71721
+   },
+   {
+    "id": "carto",
+    "label": "Données cartographiques",
+    "files": 16,
+    "bytes": 125238956,
+    "lines": 0,
+    "formats": [
+     {
+      "name": "GeoJSON",
+      "files": 14,
+      "bytes": 118905368,
+      "lines": 0
+     },
+     {
+      "name": "NPZ",
+      "files": 2,
+      "bytes": 6333588,
+      "lines": 0
+     }
+    ],
+    "bytes_year_ago": 731
+   },
+   {
+    "id": "generated",
+    "label": "Données générées ou volumineuses",
+    "files": 167,
+    "bytes": 57095715,
+    "lines": 0,
+    "formats": [
+     {
+      "name": "Résultats générés",
+      "files": 111,
+      "bytes": 26933590,
+      "lines": 0
+     },
+     {
+      "name": "JSON volumineux",
+      "files": 20,
+      "bytes": 22523286,
+      "lines": 0
+     },
+     {
+      "name": "Sauvegardes",
+      "files": 7,
+      "bytes": 5937054,
+      "lines": 0
+     },
+     {
+      "name": "Code généré ou minifié",
+      "files": 10,
+      "bytes": 913136,
+      "lines": 0
+     },
+     {
+      "name": "Verrous de dépendances",
+      "files": 12,
+      "bytes": 719264,
+      "lines": 0
+     },
+     {
+      "name": "Fichiers générés",
+      "files": 7,
+      "bytes": 69385,
+      "lines": 0
+     }
+    ],
+    "bytes_year_ago": 2782393
+   },
+   {
+    "id": "vendored",
+    "label": "Dépendances embarquées",
+    "files": 10,
+    "bytes": 866357,
+    "lines": 0,
+    "formats": [
+     {
+      "name": "Dépendances",
+      "files": 10,
+      "bytes": 866357,
+      "lines": 0
+     }
+    ],
+    "bytes_year_ago": 12155
+   },
+   {
+    "id": "media",
+    "label": "Médias et ressources",
+    "files": 235,
+    "bytes": 84804767,
+    "lines": 0,
+    "formats": [
+     {
+      "name": "Images",
+      "files": 190,
+      "bytes": 73568382,
+      "lines": 0
+     },
+     {
+      "name": "Vidéo",
+      "files": 7,
+      "bytes": 7786317,
+      "lines": 0
+     },
+     {
+      "name": "Polices",
+      "files": 26,
+      "bytes": 1781888,
+      "lines": 0
+     },
+     {
+      "name": "Images vectorielles",
+      "files": 12,
+      "bytes": 1668180,
+      "lines": 0
+     }
+    ],
+    "bytes_year_ago": 47032766
+   }
+  ]
+ },
+ "services": {
+  "total": 13,
+  "web": 11,
+  "bots": 2
+ },
+ "activity": {
+  "commits_total": 3685,
+  "commits_12m": 3140,
+  "commits_by_month": [
+   {
+    "month": "2025-07",
+    "value": 23
+   },
+   {
+    "month": "2025-08",
+    "value": 96
+   },
+   {
+    "month": "2025-09",
+    "value": 73
+   },
+   {
+    "month": "2025-10",
+    "value": 107
+   },
+   {
+    "month": "2025-11",
+    "value": 146
+   },
+   {
+    "month": "2025-12",
+    "value": 100
+   },
+   {
+    "month": "2026-01",
+    "value": 121
+   },
+   {
+    "month": "2026-02",
+    "value": 181
+   },
+   {
+    "month": "2026-03",
+    "value": 47
+   },
+   {
+    "month": "2026-04",
+    "value": 124
+   },
+   {
+    "month": "2026-05",
+    "value": 370
+   },
+   {
+    "month": "2026-06",
+    "value": 161
+   },
+   {
+    "month": "2026-07",
+    "value": 270
+   },
+   {
+    "month": "2026-08",
+    "value": 503
+   },
+   {
+    "month": "2026-09",
+    "value": 546
+   },
+   {
+    "month": "2026-10",
+    "value": 230
+   },
+   {
+    "month": "2026-11",
+    "value": 298
+   },
+   {
+    "month": "2026-12",
+    "value": 289
+   }
+  ],
+  "commits_cumulative": [
+   {
+    "month": "2025-07",
+    "value": 23
+   },
+   {
+    "month": "2025-08",
+    "value": 119
+   },
+   {
+    "month": "2025-09",
+    "value": 192
+   },
+   {
+    "month": "2025-10",
+    "value": 299
+   },
+   {
+    "month": "2025-11",
+    "value": 445
+   },
+   {
+    "month": "2025-12",
+    "value": 545
+   },
+   {
+    "month": "2026-01",
+    "value": 666
+   },
+   {
+    "month": "2026-02",
+    "value": 847
+   },
+   {
+    "month": "2026-03",
+    "value": 894
+   },
+   {
+    "month": "2026-04",
+    "value": 1018
+   },
+   {
+    "month": "2026-05",
+    "value": 1388
+   },
+   {
+    "month": "2026-06",
+    "value": 1549
+   },
+   {
+    "month": "2026-07",
+    "value": 1819
+   },
+   {
+    "month": "2026-08",
+    "value": 2322
+   },
+   {
+    "month": "2026-09",
+    "value": 2868
+   },
+   {
+    "month": "2026-10",
+    "value": 3098
+   },
+   {
+    "month": "2026-11",
+    "value": 3396
+   },
+   {
+    "month": "2026-12",
+    "value": 3685
+   }
+  ],
+  "first_commit_month": "2025-07",
+  "contributors": 3,
+  "prs_total": 563,
+  "prs_merged": 544,
+  "prs_open": 0,
+  "prs_merged_by_month": [
+   {
+    "month": "2025-07",
+    "value": 0
+   },
+   {
+    "month": "2025-08",
+    "value": 0
+   },
+   {
+    "month": "2025-09",
+    "value": 0
+   },
+   {
+    "month": "2025-10",
+    "value": 0
+   },
+   {
+    "month": "2025-11",
+    "value": 0
+   },
+   {
+    "month": "2025-12",
+    "value": 0
+   },
+   {
+    "month": "2026-01",
+    "value": 0
+   },
+   {
+    "month": "2026-02",
+    "value": 0
+   },
+   {
+    "month": "2026-03",
+    "value": 1
+   },
+   {
+    "month": "2026-04",
+    "value": 0
+   },
+   {
+    "month": "2026-05",
+    "value": 64
+   },
+   {
+    "month": "2026-06",
+    "value": 35
+   },
+   {
+    "month": "2026-07",
+    "value": 11
+   },
+   {
+    "month": "2026-08",
+    "value": 26
+   },
+   {
+    "month": "2026-09",
+    "value": 19
+   },
+   {
+    "month": "2026-10",
+    "value": 51
+   },
+   {
+    "month": "2026-11",
+    "value": 169
+   },
+   {
+    "month": "2026-12",
+    "value": 168
+   }
+  ]
+ },
+ "releases": {
+  "stable_total": 42,
+  "last_12m": 42,
+  "prerelease_total": 0,
+  "service_release_total": 25,
+  "latest": {
+   "version": "v2.4.0",
+   "date": "2026-12-04T00:36:17+01:00"
+  },
+  "first": {
+   "version": "v1.0.0",
+   "date": "2026-08-08T16:05:50+02:00"
+  },
+  "median_days_between": 0.3,
+  "by_month": [
+   {
+    "month": "2026-01",
+    "value": 0
+   },
+   {
+    "month": "2026-02",
+    "value": 0
+   },
+   {
+    "month": "2026-03",
+    "value": 0
+   },
+   {
+    "month": "2026-04",
+    "value": 0
+   },
+   {
+    "month": "2026-05",
+    "value": 0
+   },
+   {
+    "month": "2026-06",
+    "value": 0
+   },
+   {
+    "month": "2026-07",
+    "value": 0
+   },
+   {
+    "month": "2026-08",
+    "value": 20
+   },
+   {
+    "month": "2026-09",
+    "value": 6
+   },
+   {
+    "month": "2026-10",
+    "value": 0
+   },
+   {
+    "month": "2026-11",
+    "value": 11
+   },
+   {
+    "month": "2026-12",
+    "value": 5
+   }
+  ],
+  "dates": [
+   "2026-08-08",
+   "2026-08-08",
+   "2026-08-08",
+   "2026-08-08",
+   "2026-08-09",
+   "2026-08-09",
+   "2026-08-09",
+   "2026-08-09",
+   "2026-08-15",
+   "2026-08-15",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-16",
+   "2026-08-17",
+   "2026-08-28",
+   "2026-08-29",
+   "2026-09-20",
+   "2026-09-25",
+   "2026-09-26",
+   "2026-09-26",
+   "2026-09-26",
+   "2026-09-28",
+   "2026-11-17",
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-20",
+   "2026-11-20",
+   "2026-11-20",
+   "2026-11-21",
+   "2026-11-23",
+   "2026-11-23",
+   "2026-11-23",
+   "2026-11-23",
+   "2026-12-01",
+   "2026-12-01",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-04"
+  ]
+ },
+ "ci": {
+  "runs_total": 3325,
+  "runs_30d": 1153,
+  "success_rate_30d": 0.7977,
+  "median_duration_min_30d": 2.0,
+  "by_month": [
+   {
+    "month": "2026-01",
+    "success": 0,
+    "failure": 0,
+    "other": 0
+   },
+   {
+    "month": "2026-02",
+    "success": 14,
+    "failure": 0,
+    "other": 0
+   },
+   {
+    "month": "2026-03",
+    "success": 15,
+    "failure": 1,
+    "other": 0
+   },
+   {
+    "month": "2026-04",
+    "success": 41,
+    "failure": 2,
+    "other": 2
+   },
+   {
+    "month": "2026-05",
+    "success": 108,
+    "failure": 171,
+    "other": 0
+   },
+   {
+    "month": "2026-06",
+    "success": 784,
+    "failure": 149,
+    "other": 3
+   },
+   {
+    "month": "2026-07",
+    "success": 100,
+    "failure": 116,
+    "other": 0
+   },
+   {
+    "month": "2026-08",
+    "success": 172,
+    "failure": 52,
+    "other": 5
+   },
+   {
+    "month": "2026-09",
+    "success": 119,
+    "failure": 11,
+    "other": 1
+   },
+   {
+    "month": "2026-10",
+    "success": 237,
+    "failure": 36,
+    "other": 24
+   },
+   {
+    "month": "2026-11",
+    "success": 457,
+    "failure": 165,
+    "other": 73
+   },
+   {
+    "month": "2026-12",
+    "success": 304,
+    "failure": 27,
+    "other": 131
+   }
+  ]
+ },
+ "history": [
+  {
+   "month": "2025-07",
+   "date": "2025-07-31",
+   "lines": 16898,
+   "by_language": {
+    "Python": 10471,
+    "HTML": 5427,
+    "JavaScript": 611,
+    "CSS": 350,
+    "Shell": 28,
+    "Autres": 11
+   }
+  },
+  {
+   "month": "2025-08",
+   "date": "2025-08-31",
+   "lines": 25728,
+   "by_language": {
+    "Python": 17517,
+    "JavaScript": 3656,
+    "CSS": 1678,
+    "HTML": 1251,
+    "Shell": 1171,
+    "Autres": 455
+   }
+  },
+  {
+   "month": "2025-09",
+   "date": "2025-09-30",
+   "lines": 39802,
+   "by_language": {
+    "Python": 18771,
+    "HTML": 8773,
+    "CSS": 5987,
+    "JavaScript": 5010,
+    "Shell": 1250,
+    "Autres": 11
+   }
+  },
+  {
+   "month": "2025-10",
+   "date": "2025-10-31",
+   "lines": 55399,
+   "by_language": {
+    "Python": 31175,
+    "HTML": 10146,
+    "CSS": 7102,
+    "JavaScript": 5125,
+    "Shell": 1284,
+    "Autres": 567
+   }
+  },
+  {
+   "month": "2025-11",
+   "date": "2025-11-30",
+   "lines": 75775,
+   "by_language": {
+    "Python": 44836,
+    "HTML": 11101,
+    "CSS": 8814,
+    "JavaScript": 7096,
+    "Shell": 1771,
+    "JSX": 1116,
+    "Autres": 1041
+   }
+  },
+  {
+   "month": "2025-12",
+   "date": "2025-12-31",
+   "lines": 85449,
+   "by_language": {
+    "Python": 48387,
+    "HTML": 14635,
+    "CSS": 10111,
+    "JavaScript": 7907,
+    "Shell": 1901,
+    "JSX": 1320,
+    "Autres": 1188
+   }
+  },
+  {
+   "month": "2026-01",
+   "date": "2026-01-31",
+   "lines": 98349,
+   "by_language": {
+    "Python": 59529,
+    "HTML": 14635,
+    "CSS": 10199,
+    "JavaScript": 7907,
+    "Shell": 1974,
+    "JSX": 1451,
+    "Autres": 2654
+   }
+  },
+  {
+   "month": "2026-02",
+   "date": "2026-02-28",
+   "lines": 122343,
+   "by_language": {
+    "Python": 78717,
+    "HTML": 16219,
+    "CSS": 11544,
+    "JavaScript": 9040,
+    "Shell": 2489,
+    "JSX": 1665,
+    "Autres": 2669
+   }
+  },
+  {
+   "month": "2026-03",
+   "date": "2026-03-31",
+   "lines": 123248,
+   "by_language": {
+    "Python": 79538,
+    "HTML": 16219,
+    "CSS": 11544,
+    "JavaScript": 9040,
+    "Shell": 2489,
+    "JSX": 1749,
+    "Autres": 2669
+   }
+  },
+  {
+   "month": "2026-04",
+   "date": "2026-04-30",
+   "lines": 135176,
+   "by_language": {
+    "Python": 83699,
+    "HTML": 16082,
+    "CSS": 12757,
+    "JavaScript": 10540,
+    "Shell": 3188,
+    "TSX": 2635,
+    "JSX": 1749,
+    "TypeScript": 1634,
+    "Autres": 2892
+   }
+  },
+  {
+   "month": "2026-05",
+   "date": "2026-05-31",
+   "lines": 171595,
+   "by_language": {
+    "Python": 98895,
+    "HTML": 21927,
+    "JavaScript": 19425,
+    "CSS": 15734,
+    "TSX": 4412,
+    "Shell": 3965,
+    "TypeScript": 2291,
+    "JSX": 1749,
+    "Autres": 3197
+   }
+  },
+  {
+   "month": "2026-06",
+   "date": "2026-06-30",
+   "lines": 217900,
+   "by_language": {
+    "Python": 110156,
+    "JavaScript": 28547,
+    "HTML": 21476,
+    "TSX": 20006,
+    "CSS": 19098,
+    "TypeScript": 8679,
+    "Shell": 4204,
+    "JSX": 2250,
+    "Autres": 3484
+   }
+  },
+  {
+   "month": "2026-07",
+   "date": "2026-07-31",
+   "lines": 268416,
+   "by_language": {
+    "Python": 128163,
+    "JavaScript": 40747,
+    "CSS": 25328,
+    "TSX": 23561,
+    "HTML": 22777,
+    "TypeScript": 12468,
+    "JSX": 7276,
+    "Shell": 4527,
+    "Autres": 3569
+   }
+  },
+  {
+   "month": "2026-08",
+   "date": "2026-08-31",
+   "lines": 328076,
+   "by_language": {
+    "Python": 165311,
+    "JavaScript": 53164,
+    "CSS": 28478,
+    "HTML": 26678,
+    "TSX": 23561,
+    "TypeScript": 12468,
+    "JSX": 7447,
+    "Shell": 4635,
+    "Autres": 6334
+   }
+  },
+  {
+   "month": "2026-09",
+   "date": "2026-09-30",
+   "lines": 408844,
+   "by_language": {
+    "Python": 211779,
+    "JavaScript": 78095,
+    "CSS": 36091,
+    "HTML": 23808,
+    "TSX": 23561,
+    "TypeScript": 12545,
+    "JSX": 9032,
+    "Shell": 6604,
+    "Autres": 7329
+   }
+  },
+  {
+   "month": "2026-10",
+   "date": "2026-10-31",
+   "lines": 454191,
+   "by_language": {
+    "Python": 245406,
+    "JavaScript": 86820,
+    "CSS": 37026,
+    "HTML": 24346,
+    "TSX": 23867,
+    "TypeScript": 12972,
+    "JSX": 9065,
+    "Shell": 7240,
+    "Autres": 7449
+   }
+  },
+  {
+   "month": "2026-11",
+   "date": "2026-11-30",
+   "lines": 509026,
+   "by_language": {
+    "Python": 273733,
+    "JavaScript": 111464,
+    "CSS": 37672,
+    "HTML": 24000,
+    "TSX": 23868,
+    "TypeScript": 13425,
+    "JSX": 9065,
+    "Shell": 7321,
+    "Autres": 8478
+   }
+  },
+  {
+   "month": "2026-12",
+   "date": "2026-12-04",
+   "lines": 542094,
+   "by_language": {
+    "Python": 302605,
+    "JavaScript": 113104,
+    "CSS": 38544,
+    "HTML": 24882,
+    "TSX": 23857,
+    "TypeScript": 13393,
+    "JSX": 9065,
+    "Shell": 8015,
+    "Autres": 8629
+   }
+  }
+ ]
+}

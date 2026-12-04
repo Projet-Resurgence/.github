@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="1044" viewBox="0 0 420 1044" role="img" aria-labelledby="title desc">
+<title id="title">23 composants, une seule base de code</title>
+<desc id="desc">Lignes de code par composant : Infrastructure &amp; orchestration 168202; API de jeu 85955; Tableau de bord joueur 57717; FootSim 36655; Administration 25617; Atelier technologique 21766; Bibliothèque commune 20376; Carte interactive 19883; Site public 18288; Bot C.L.E.A 17093; Bot M.A.R.C 14851; Éditeur RP 11427; Kanban 10588; Moteur vidéo 8762; Authentification 5338; Catalogue militaire 4430; Assistant IA 3941; Collecteur de statistiques 3377; Calculateur 2900; Navigation inter-sites 2218; Portail de documentation 1832; Moteur cartographique 527; Kit d'agents 351.</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#221c0f}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#4d4432} .f{fill:#6f6550} .a{fill:#8a6d18}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#8a6d18}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#8a6d18" stroke-width="1.2" opacity="0.08"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="418" height="1042" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="419" height="1043" rx="10" fill="#f8f4e9" stroke="#ddd2b8"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="420" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="420" y2="58" stroke="#ddd2b8"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 20 V6 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M6 1024 V1038 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 1024 V1038 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 05 · COMPOSANTS</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">23 composants, une seule base de code</text>
+<text class="t" x="28" y="96" font-size="13">Infrastructure &amp; orchestration</text><text class="t f" x="392" y="96" font-size="10.5" text-anchor="end">infrastructure</text>
+<rect class="grow" style="animation-delay:0.00s" x="28" y="102" width="294.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="330.0" y="113" font-size="11.5">168 202</text>
+<text class="t" x="28" y="136" font-size="13">API de jeu</text><text class="t f" x="392" y="136" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.04s" x="28" y="142" width="150.2" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="186.2" y="153" font-size="11.5">85 955</text>
+<text class="t" x="28" y="176" font-size="13">Tableau de bord joueur</text><text class="t f" x="392" y="176" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.08s" x="28" y="182" width="100.9" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="136.9" y="193" font-size="11.5">57 717</text>
+<text class="t" x="28" y="216" font-size="13">FootSim</text><text class="t f" x="392" y="216" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.12s" x="28" y="222" width="64.1" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="100.1" y="233" font-size="11.5">36 655</text>
+<text class="t" x="28" y="256" font-size="13">Administration</text><text class="t f" x="392" y="256" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.16s" x="28" y="262" width="44.8" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="80.8" y="273" font-size="11.5">25 617</text>
+<text class="t" x="28" y="296" font-size="13">Atelier technologique</text><text class="t f" x="392" y="296" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.20s" x="28" y="302" width="38.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="74.0" y="313" font-size="11.5">21 766</text>
+<text class="t" x="28" y="336" font-size="13">Bibliothèque commune</text><text class="t f" x="392" y="336" font-size="10.5" text-anchor="end">bibliothèque</text>
+<rect class="grow" style="animation-delay:0.24s" x="28" y="342" width="35.6" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="71.6" y="353" font-size="11.5">20 376</text>
+<text class="t" x="28" y="376" font-size="13">Carte interactive</text><text class="t f" x="392" y="376" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.28s" x="28" y="382" width="34.8" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="70.8" y="393" font-size="11.5">19 883</text>
+<text class="t" x="28" y="416" font-size="13">Site public</text><text class="t f" x="392" y="416" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.32s" x="28" y="422" width="32.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="68.0" y="433" font-size="11.5">18 288</text>
+<text class="t" x="28" y="456" font-size="13">Bot C.L.E.A</text><text class="t f" x="392" y="456" font-size="10.5" text-anchor="end">bot discord</text>
+<rect class="grow" style="animation-delay:0.36s" x="28" y="462" width="29.9" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="65.9" y="473" font-size="11.5">17 093</text>
+<text class="t" x="28" y="496" font-size="13">Bot M.A.R.C</text><text class="t f" x="392" y="496" font-size="10.5" text-anchor="end">bot discord</text>
+<rect class="grow" style="animation-delay:0.40s" x="28" y="502" width="26.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="62.0" y="513" font-size="11.5">14 851</text>
+<text class="t" x="28" y="536" font-size="13">Éditeur RP</text><text class="t f" x="392" y="536" font-size="10.5" text-anchor="end">bibliothèque</text>
+<rect class="grow" style="animation-delay:0.44s" x="28" y="542" width="20.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="56.0" y="553" font-size="11.5">11 427</text>
+<text class="t" x="28" y="576" font-size="13">Kanban</text><text class="t f" x="392" y="576" font-size="10.5" text-anchor="end">outil</text>
+<rect class="grow" style="animation-delay:0.48s" x="28" y="582" width="18.5" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="54.5" y="593" font-size="11.5">10 588</text>
+<text class="t" x="28" y="616" font-size="13">Moteur vidéo</text><text class="t f" x="392" y="616" font-size="10.5" text-anchor="end">outil</text>
+<rect class="grow" style="animation-delay:0.52s" x="28" y="622" width="15.3" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="51.3" y="633" font-size="11.5">8 762</text>
+<text class="t" x="28" y="656" font-size="13">Authentification</text><text class="t f" x="392" y="656" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.56s" x="28" y="662" width="9.3" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="45.3" y="673" font-size="11.5">5 338</text>
+<text class="t" x="28" y="696" font-size="13">Catalogue militaire</text><text class="t f" x="392" y="696" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.60s" x="28" y="702" width="7.7" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="43.7" y="713" font-size="11.5">4 430</text>
+<text class="t" x="28" y="736" font-size="13">Assistant IA</text><text class="t f" x="392" y="736" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.64s" x="28" y="742" width="6.9" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="42.9" y="753" font-size="11.5">3 941</text>
+<text class="t" x="28" y="776" font-size="13">Collecteur de statistiques</text><text class="t f" x="392" y="776" font-size="10.5" text-anchor="end">outil</text>
+<rect class="grow" style="animation-delay:0.68s" x="28" y="782" width="5.9" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="41.9" y="793" font-size="11.5">3 377</text>
+<text class="t" x="28" y="816" font-size="13">Calculateur</text><text class="t f" x="392" y="816" font-size="10.5" text-anchor="end">service</text>
+<rect class="grow" style="animation-delay:0.72s" x="28" y="822" width="5.1" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="41.1" y="833" font-size="11.5">2 900</text>
+<text class="t" x="28" y="856" font-size="13">Navigation inter-sites</text><text class="t f" x="392" y="856" font-size="10.5" text-anchor="end">bibliothèque</text>
+<rect class="grow" style="animation-delay:0.76s" x="28" y="862" width="3.9" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="39.9" y="873" font-size="11.5">2 218</text>
+<text class="t" x="28" y="896" font-size="13">Portail de documentation</text><text class="t f" x="392" y="896" font-size="10.5" text-anchor="end">outil</text>
+<rect class="grow" style="animation-delay:0.80s" x="28" y="902" width="3.2" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="39.2" y="913" font-size="11.5">1 832</text>
+<text class="t" x="28" y="936" font-size="13">Moteur cartographique</text><text class="t f" x="392" y="936" font-size="10.5" text-anchor="end">bibliothèque</text>
+<rect class="grow" style="animation-delay:0.84s" x="28" y="942" width="3.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="39.0" y="953" font-size="11.5">527</text>
+<text class="t" x="28" y="976" font-size="13">Kit d'agents</text><text class="t f" x="392" y="976" font-size="10.5" text-anchor="end">outil</text>
+<rect class="grow" style="animation-delay:0.88s" x="28" y="982" width="3.0" height="12" rx="4" fill="#8a6d18"/><text class="t m s" x="39.0" y="993" font-size="11.5">351</text>
+<text class="t f" x="396" y="1028" font-size="10.5" text-anchor="end">Actualisé le 4 déc. 2026 · statistiques agrégées</text>
+</svg>
