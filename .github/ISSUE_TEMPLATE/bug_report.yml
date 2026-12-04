@@ -17,8 +17,6 @@ body:
         - PR_API
         - PAPA
         - Game-Dashboard
-        - TechPanel
-        - WebCalculator
         - Kanbanizer
         - OnlineMap
         - LLM_api
