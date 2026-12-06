@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="576" viewBox="0 0 420 576" role="img" aria-labelledby="title desc">
+<title id="title">Projet Résurgence en chiffres</title>
+<desc id="desc">530 276 lignes de code actif ; 24 dépôts actifs ; 10 services ; 3899 commits ; 652 PR fusionnées ; 3 contributeurs.</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#221c0f}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#4d4432} .f{fill:#6f6550} .a{fill:#8a6d18}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#8a6d18}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#8a6d18" stroke-width="1.2" opacity="0.08"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="418" height="574" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="419" height="575" rx="10" fill="#f8f4e9" stroke="#ddd2b8"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="420" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="420" y2="58" stroke="#ddd2b8"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 20 V6 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M6 556 V570 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 556 V570 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 01 · ÉTAT DE L’ÉCOSYSTÈME</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">Projet Résurgence en chiffres</text>
+<text class="t m fade" x="28" y="128" font-size="40" font-weight="700" letter-spacing="-1">530 276</text>
+<text class="t s" x="30" y="154" font-size="14">lignes de code actif, 18 langages</text>
+<path d="M28,248 L28.0,246.3 L49.4,245.5 L70.8,244.1 L92.2,242.6 L113.6,240.6 L135.1,239.6 L156.5,238.4 L177.9,236.0 L199.3,235.9 L220.7,234.7 L242.1,231.2 L263.5,226.6 L284.9,221.7 L306.4,215.8 L327.8,207.9 L349.2,203.5 L370.6,198.1 L392.0,196.0 L392,248 Z" fill="#8a6d18" opacity="0.12" class="fade"/>
+<polyline points="28.0,246.3 49.4,245.5 70.8,244.1 92.2,242.6 113.6,240.6 135.1,239.6 156.5,238.4 177.9,236.0 199.3,235.9 220.7,234.7 242.1,231.2 263.5,226.6 284.9,221.7 306.4,215.8 327.8,207.9 349.2,203.5 370.6,198.1 392.0,196.0" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" class="draw"/>
+<circle cx="392.0" cy="196.0" r="4" fill="#8a6d18" stroke="#f8f4e9" stroke-width="2"/>
+<text class="t f" x="28" y="264" font-size="10.5">juil. 2025</text>
+<text class="t f" x="392" y="264" font-size="10.5" text-anchor="end">aujourd’hui</text>
+<text class="t s" x="28" y="188" font-size="11">Croissance du code actif</text>
+<g class="fade" style="animation-delay:0.15s"><rect x="28.0" y="290" width="177.0" height="74" rx="6" fill="#fdfaf2" stroke="#ddd2b8"/><rect x="28.0" y="290" width="3" height="74" rx="1.5" fill="#8a6d18"/><text class="t m" x="44.0" y="321" font-size="22" font-weight="700">24</text><text class="t s" x="44.0" y="340" font-size="12">dépôts actifs</text><text class="t f" x="44.0" y="355" font-size="10.5">5 historiques</text></g>
+<g class="fade" style="animation-delay:0.23s"><rect x="215.0" y="290" width="177.0" height="74" rx="6" fill="#fdfaf2" stroke="#ddd2b8"/><rect x="215.0" y="290" width="3" height="74" rx="1.5" fill="#8a6d18"/><text class="t m" x="231.0" y="321" font-size="22" font-weight="700">10</text><text class="t s" x="231.0" y="340" font-size="12">services</text><text class="t f" x="231.0" y="355" font-size="10.5">8 web · 2 bots</text></g>
+<g class="fade" style="animation-delay:0.31s"><rect x="28.0" y="374" width="177.0" height="74" rx="6" fill="#fdfaf2" stroke="#ddd2b8"/><rect x="28.0" y="374" width="3" height="74" rx="1.5" fill="#8a6d18"/><text class="t m" x="44.0" y="405" font-size="22" font-weight="700">3,9 k</text><text class="t s" x="44.0" y="424" font-size="12">commits</text><text class="t f" x="44.0" y="439" font-size="10.5">3,4 k sur 12 mois</text></g>
+<g class="fade" style="animation-delay:0.39s"><rect x="215.0" y="374" width="177.0" height="74" rx="6" fill="#fdfaf2" stroke="#ddd2b8"/><rect x="215.0" y="374" width="3" height="74" rx="1.5" fill="#8a6d18"/><text class="t m" x="231.0" y="405" font-size="22" font-weight="700">652</text><text class="t s" x="231.0" y="424" font-size="12">PR fusionnées</text><text class="t f" x="231.0" y="439" font-size="10.5">3 contributeurs</text></g>
+<g class="fade" style="animation-delay:0.47s"><rect x="28.0" y="458" width="364.0" height="74" rx="6" fill="#fdfaf2" stroke="#ddd2b8"/><rect x="28.0" y="458" width="3" height="74" rx="1.5" fill="#8a6d18"/><text class="t m" x="44.0" y="489" font-size="22" font-weight="700">v2.6.1</text><text class="t s" x="44.0" y="508" font-size="12">dernière release</text><text class="t f" x="44.0" y="523" font-size="10.5">45 publiées</text></g>
+<text class="t f" x="396" y="560" font-size="10.5" text-anchor="end">Actualisé le 6 déc. 2026 · statistiques agrégées</text>
+</svg>
