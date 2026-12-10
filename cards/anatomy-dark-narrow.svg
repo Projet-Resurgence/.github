@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="1164" viewBox="0 0 420 1164" role="img" aria-labelledby="title desc">
+<title id="title">À quoi sert chaque ligne</title>
+<desc id="desc">Code actif par fonction : Backend et API 105690 lignes (19,1 %); Interfaces web 125736 lignes (22,8 %); Applications desktop et mobile 16597 lignes (3,0 %); Bots Discord 32001 lignes (5,8 %); Cartographie 24745 lignes (4,5 %); Données et migrations 32708 lignes (5,9 %); Bibliothèques partagées 25420 lignes (4,6 %); Infrastructure, CI/CD et déploiement 15123 lignes (2,7 %); Tests et qualité 125818 lignes (22,8 %); Outillage de développement 48326 lignes (8,8 %). Étiquettes transversales : IAM, sécurité et confidentialité 24474 lignes.</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#f0f0f0}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#b0b0b0} .f{fill:#888888} .a{fill:#D5B654}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#D5B654}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#D5B654" stroke-width="1.2" opacity="0.06"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="418" height="1162" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="419" height="1163" rx="10" fill="#161616" stroke="#2d2d2d"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="420" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="420" y2="58" stroke="#2d2d2d"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M414 20 V6 H400" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M6 1144 V1158 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M414 1144 V1158 H400" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 04 · ANATOMIE TECHNOLOGIQUE</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">À quoi sert chaque ligne</text>
+<text class="t" x="28" y="88" font-size="13.5" font-weight="600">Backend et API</text>
+<text class="t m s" x="28" y="105" font-size="11.5">105 690 lignes · 19,1 % · ×23,0 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="114" width="364.0" height="10" rx="4.0" fill="#b8962e"/>
+<text class="t f" x="28" y="138" font-size="10.5">Python 100 %</text>
+<text class="t" x="28" y="167.5" font-size="13.5" font-weight="600">Interfaces web</text>
+<text class="t m s" x="28" y="184.5" font-size="11.5">125 736 lignes · 22,8 % · ×4,9 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="193.5" width="138.6" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.03s" x="168.6" y="193.5" width="70.5" height="10" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.06s" x="241.1" y="193.5" width="66.7" height="10" rx="4.0" fill="#eb6263"/>
+<rect class="grow" style="animation-delay:0.09s" x="309.8" y="193.5" width="49.7" height="10" rx="4.0" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.12s" x="361.6" y="193.5" width="30.4" height="10" rx="4.0" fill="#9887ef"/>
+<text class="t f" x="28" y="217.5" font-size="10.5">JavaScript 39 % · CSS 20 % · TSX 19 % · HTML 14 % · TypeScript 8,5 %</text>
+<text class="t" x="28" y="247.0" font-size="13.5" font-weight="600">Applications desktop et mobile</text>
+<text class="t m s" x="28" y="264.0" font-size="11.5">16 597 lignes · 3,0 % · apparu cette année</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="273.0" width="294.2" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.03s" x="324.2" y="273.0" width="23.5" height="10" rx="4.0" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.06s" x="349.8" y="273.0" width="11.5" height="10" rx="4.0" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.09s" x="363.3" y="273.0" width="8.2" height="10" rx="4.0" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.12s" x="373.5" y="273.0" width="3.4" height="10" rx="1.7" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.15s" x="378.9" y="273.0" width="2.6" height="10" rx="1.3" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.18s" x="383.5" y="273.0" width="1.5" height="10" rx="0.8" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.21s" x="387.0" y="273.0" width="1.5" height="10" rx="0.7" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.24s" x="390.5" y="273.0" width="1.5" height="10" rx="0.7" fill="#e76624"/>
+<text class="t f" x="28" y="297.0" font-size="10.5">JavaScript 85 % · Kotlin 6,8 % · Shell 3,3 % · TypeScript 2,4 % · CSS</text>
+<text class="t f" x="28" y="310.5" font-size="10.5">0,97 % · Python 0,76 % · Batch 0,44 % · PowerShell 0,15 % · HTML</text>
+<text class="t f" x="28" y="324.0" font-size="10.5">0,030 %</text>
+<text class="t" x="28" y="353.5" font-size="13.5" font-weight="600">Bots Discord</text>
+<text class="t m s" x="28" y="370.5" font-size="11.5">32 001 lignes · 5,8 % · ×1,3 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="379.5" width="353.5" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="383.5" y="379.5" width="1.5" height="10" rx="0.7" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.06s" x="387.0" y="379.5" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.09s" x="390.5" y="379.5" width="1.5" height="10" rx="0.7" fill="#a8a8a8"/>
+<text class="t f" x="28" y="403.5" font-size="10.5">Python 99 % · Shell 0,26 % · Dockerfile 0,18 % · Makefile 0,12 %</text>
+<text class="t" x="28" y="433.0" font-size="13.5" font-weight="600">Cartographie</text>
+<text class="t m s" x="28" y="450.0" font-size="11.5">24 745 lignes · 4,5 % · ×6,1 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="459.0" width="135.3" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="165.3" y="459.0" width="126.7" height="10" rx="4.0" fill="#0aac23"/>
+<rect class="grow" style="animation-delay:0.06s" x="294.0" y="459.0" width="42.3" height="10" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.09s" x="338.3" y="459.0" width="28.3" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.12s" x="368.5" y="459.0" width="6.9" height="10" rx="3.5" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.15s" x="377.5" y="459.0" width="4.1" height="10" rx="2.0" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.18s" x="383.5" y="459.0" width="1.5" height="10" rx="0.7" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.21s" x="387.0" y="459.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.24s" x="390.5" y="459.0" width="1.5" height="10" rx="0.7" fill="#8a8a8a"/>
+<text class="t f" x="28" y="483.0" font-size="10.5">Python 39 % · JSX 37 % · CSS 12 % · JavaScript 8,2 % · C++ 2,0 % · Shell</text>
+<text class="t f" x="28" y="496.5" font-size="10.5">1,2 % · HTML 0,26 % · Dockerfile 0,25 % · CMake 0,12 %</text>
+<text class="t" x="28" y="526.0" font-size="13.5" font-weight="600">Données et migrations</text>
+<text class="t m s" x="28" y="543.0" font-size="11.5">32 708 lignes · 5,9 % · ×3,7 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="552.0" width="292.2" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="322.2" y="552.0" width="59.0" height="10" rx="4.0" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.06s" x="383.1" y="552.0" width="5.4" height="10" rx="2.7" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.09s" x="390.5" y="552.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<text class="t f" x="28" y="576.0" font-size="10.5">Python 82 % · SQL 17 % · Shell 1,5 % · Dockerfile 0,049 %</text>
+<text class="t" x="28" y="605.5" font-size="13.5" font-weight="600">Bibliothèques partagées</text>
+<text class="t m s" x="28" y="622.5" font-size="11.5">25 420 lignes · 4,6 % · ×4,4 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="631.5" width="159.1" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.03s" x="189.1" y="631.5" width="122.1" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.06s" x="313.2" y="631.5" width="71.8" height="10" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.09s" x="387.1" y="631.5" width="4.9" height="10" rx="2.5" fill="#e76624"/>
+<text class="t f" x="28" y="655.5" font-size="10.5">JavaScript 44 % · Python 34 % · CSS 20 % · HTML 1,4 %</text>
+<text class="t" x="28" y="685.0" font-size="13.5" font-weight="600">Infrastructure, CI/CD et déploiement</text>
+<text class="t m s" x="28" y="702.0" font-size="11.5">15 123 lignes · 2,7 % · ×23,9 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="711.0" width="208.9" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="238.9" y="711.0" width="103.0" height="10" rx="4.0" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.06s" x="343.8" y="711.0" width="14.1" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.09s" x="359.9" y="711.0" width="13.7" height="10" rx="4.0" fill="#a8a8a8"/>
+<rect class="grow" style="animation-delay:0.12s" x="375.7" y="711.0" width="9.3" height="10" rx="4.0" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.15s" x="387.0" y="711.0" width="1.5" height="10" rx="0.8" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.18s" x="390.5" y="711.0" width="1.5" height="10" rx="0.7" fill="#a8a8a8"/>
+<text class="t f" x="28" y="735.0" font-size="10.5">Python 59 % · Shell 29 % · JavaScript 4,0 % · BASH 3,9 % · Dockerfile</text>
+<text class="t f" x="28" y="748.5" font-size="10.5">2,7 % · TypeScript 0,44 % · Makefile 0,19 %</text>
+<text class="t" x="28" y="778.0" font-size="13.5" font-weight="600">Tests et qualité</text>
+<text class="t m s" x="28" y="795.0" font-size="11.5">125 818 lignes · 22,8 % · ×54,5 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="804.0" width="277.8" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="307.8" y="804.0" width="61.4" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.06s" x="371.3" y="804.0" width="5.1" height="10" rx="2.5" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.09s" x="378.3" y="804.0" width="3.2" height="10" rx="1.6" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.12s" x="383.5" y="804.0" width="1.5" height="10" rx="0.7" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.15s" x="387.0" y="804.0" width="1.5" height="10" rx="0.7" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.18s" x="390.5" y="804.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<text class="t f" x="28" y="828.0" font-size="10.5">Python 79 % · JavaScript 18 % · TypeScript 1,4 % · Shell 0,91 % · HTML</text>
+<text class="t f" x="28" y="841.5" font-size="10.5">0,42 % · Kotlin 0,28 % · Dockerfile 0,017 %</text>
+<text class="t" x="28" y="871.0" font-size="13.5" font-weight="600">Outillage de développement</text>
+<text class="t m s" x="28" y="888.0" font-size="11.5">48 326 lignes · 8,8 % · ×5,2 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="897.0" width="218.7" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="248.7" y="897.0" width="67.4" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.06s" x="318.1" y="897.0" width="32.2" height="10" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.09s" x="352.3" y="897.0" width="18.6" height="10" rx="4.0" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.12s" x="373.0" y="897.0" width="6.7" height="10" rx="3.4" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.15s" x="381.7" y="897.0" width="2.6" height="10" rx="1.3" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.18s" x="386.3" y="897.0" width="2.2" height="10" rx="1.1" fill="#eb6263"/>
+<rect class="grow" style="animation-delay:0.21s" x="390.5" y="897.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<text class="t f" x="28" y="921.0" font-size="10.5">Python 63 % · JavaScript 19 % · CSS 9,2 % · HTML 5,3 % · Shell 1,9 % ·</text>
+<text class="t f" x="28" y="934.5" font-size="10.5">TypeScript 0,76 % · TSX 0,63 % · Vue 0,066 %</text>
+<line x1="28" x2="392" y1="960.0" y2="960.0" stroke="#2d2d2d"/>
+<text class="k" x="28" y="980.0">ÉTIQUETTES TRANSVERSALES</text>
+<text class="t f" x="28" y="996.0" font-size="10.5">Lignes déjà comptées dans une catégorie ci-dessus : ces totaux ne s’y</text>
+<text class="t f" x="28" y="1010.0" font-size="10.5">ajoutent pas.</text>
+<text class="t" x="28" y="1036.0" font-size="13.5" font-weight="600">IAM, sécurité et confidentialité</text>
+<text class="t m s" x="28" y="1053.0" font-size="11.5">24 474 lignes · 4,4 % · ×14,2 en 12 mois</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="1062.0" width="297.0" height="10" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="327.0" y="1062.0" width="18.8" height="10" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.06s" x="347.8" y="1062.0" width="10.3" height="10" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.09s" x="360.1" y="1062.0" width="9.0" height="10" rx="4.0" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.12s" x="371.1" y="1062.0" width="2.7" height="10" rx="1.3" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.15s" x="375.8" y="1062.0" width="2.3" height="10" rx="1.1" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.18s" x="380.0" y="1062.0" width="1.5" height="10" rx="0.7" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.21s" x="383.5" y="1062.0" width="1.5" height="10" rx="0.7" fill="#eb6263"/>
+<rect class="grow" style="animation-delay:0.24s" x="387.0" y="1062.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.27s" x="390.5" y="1062.0" width="1.5" height="10" rx="0.7" fill="#6f6f6f"/>
+<text class="t f" x="28" y="1086.0" font-size="10.5">Python 86 % · CSS 5,5 % · JavaScript 3,0 % · HTML 2,6 % · SQL 0,77 % ·</text>
+<text class="t f" x="28" y="1099.5" font-size="10.5">Shell 0,66 % · TypeScript 0,41 % · TSX 0,34 % · Dockerfile 0,17 % · Vue</text>
+<text class="t f" x="28" y="1113.0" font-size="10.5">0,13 %</text>
+<text class="t f" x="396" y="1148" font-size="10.5" text-anchor="end">Actualisé le 10 déc. 2026 · statistiques agrégées</text>
+</svg>

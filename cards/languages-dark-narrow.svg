@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="752" viewBox="0 0 420 752" role="img" aria-labelledby="title desc">
+<title id="title">18 langages, tous comptés</title>
+<desc id="desc">Code actif par langage : Python 321946 lignes (58,3 %); JavaScript 108450 lignes (19,6 %); CSS 37646 lignes (6,8 %); TSX 23857 lignes (4,3 %); HTML 21110 lignes (3,8 %); TypeScript 13394 lignes (2,4 %); JSX 9065 lignes (1,6 %); Shell 7932 lignes (1,4 %); SQL 5406 lignes (0,98 %); Kotlin 1486 lignes (0,27 %); BASH 591 lignes (0,11 %); Dockerfile 559 lignes (0,10 %); C++ 497 lignes (0,090 %); Batch 73 lignes (0,013 %); Makefile 65 lignes (0,012 %); Vue 32 lignes (0,0058 %); CMake 30 lignes (0,0054 %); PowerShell 25 lignes (0,0045 %).</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#f0f0f0}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#b0b0b0} .f{fill:#888888} .a{fill:#D5B654}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#D5B654}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#D5B654" stroke-width="1.2" opacity="0.06"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="418" height="750" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="419" height="751" rx="10" fill="#161616" stroke="#2d2d2d"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="420" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="420" y2="58" stroke="#2d2d2d"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M414 20 V6 H400" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M6 732 V746 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M414 732 V746 H400" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 03 · LANGAGES</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">18 langages, tous comptés</text>
+<rect class="grow" style="animation-delay:0.00s" x="28.0" y="80" width="185.9" height="22" rx="4.0" fill="#b8962e"/>
+<rect class="grow" style="animation-delay:0.03s" x="215.9" y="80" width="62.6" height="22" rx="4.0" fill="#338ced"/>
+<rect class="grow" style="animation-delay:0.06s" x="280.6" y="80" width="21.7" height="22" rx="4.0" fill="#00a888"/>
+<rect class="grow" style="animation-delay:0.09s" x="304.3" y="80" width="13.8" height="22" rx="4.0" fill="#eb6263"/>
+<rect class="grow" style="animation-delay:0.12s" x="320.1" y="80" width="12.2" height="22" rx="4.0" fill="#e76624"/>
+<rect class="grow" style="animation-delay:0.15s" x="334.3" y="80" width="7.7" height="22" rx="3.9" fill="#9887ef"/>
+<rect class="grow" style="animation-delay:0.18s" x="344.0" y="80" width="5.2" height="22" rx="2.6" fill="#0aac23"/>
+<rect class="grow" style="animation-delay:0.21s" x="351.3" y="80" width="4.6" height="22" rx="2.3" fill="#e24d8b"/>
+<rect class="grow" style="animation-delay:0.24s" x="357.8" y="80" width="3.1" height="22" rx="1.6" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.27s" x="363.0" y="80" width="1.4" height="22" rx="0.7" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.30s" x="366.4" y="80" width="1.4" height="22" rx="0.7" fill="#a8a8a8"/>
+<rect class="grow" style="animation-delay:0.33s" x="369.9" y="80" width="1.4" height="22" rx="0.7" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.36s" x="373.3" y="80" width="1.4" height="22" rx="0.7" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.39s" x="376.8" y="80" width="1.4" height="22" rx="0.7" fill="#5c5c5c"/>
+<rect class="grow" style="animation-delay:0.42s" x="380.2" y="80" width="1.4" height="22" rx="0.7" fill="#a8a8a8"/>
+<rect class="grow" style="animation-delay:0.45s" x="383.7" y="80" width="1.4" height="22" rx="0.7" fill="#6f6f6f"/>
+<rect class="grow" style="animation-delay:0.48s" x="387.1" y="80" width="1.4" height="22" rx="0.7" fill="#8a8a8a"/>
+<rect class="grow" style="animation-delay:0.51s" x="390.6" y="80" width="1.4" height="22" rx="0.7" fill="#5c5c5c"/>
+<g class="fade" style="animation-delay:0.20s"><rect x="28.0" y="120" width="11" height="11" rx="3" fill="#b8962e"/><text class="t" x="46.0" y="130" font-size="13" font-weight="600">Python</text><text class="t m s" x="392.0" y="130" font-size="11.5" text-anchor="end">321 946 · 58,3 %</text><rect x="46.0" y="136" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="136" width="338.0" height="4" rx="2" fill="#b8962e"/></g>
+<g class="fade" style="animation-delay:0.23s"><rect x="28.0" y="150" width="11" height="11" rx="3" fill="#338ced"/><text class="t" x="46.0" y="160" font-size="13" font-weight="600">JavaScript</text><text class="t m s" x="392.0" y="160" font-size="11.5" text-anchor="end">108 450 · 19,6 %</text><rect x="46.0" y="166" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="166" width="113.9" height="4" rx="2" fill="#338ced"/></g>
+<g class="fade" style="animation-delay:0.26s"><rect x="28.0" y="180" width="11" height="11" rx="3" fill="#00a888"/><text class="t" x="46.0" y="190" font-size="13" font-weight="600">CSS</text><text class="t m s" x="392.0" y="190" font-size="11.5" text-anchor="end">37 646 · 6,8 %</text><rect x="46.0" y="196" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="196" width="39.5" height="4" rx="2" fill="#00a888"/></g>
+<g class="fade" style="animation-delay:0.29s"><rect x="28.0" y="210" width="11" height="11" rx="3" fill="#eb6263"/><text class="t" x="46.0" y="220" font-size="13" font-weight="600">TSX</text><text class="t m s" x="392.0" y="220" font-size="11.5" text-anchor="end">23 857 · 4,3 %</text><rect x="46.0" y="226" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="226" width="25.0" height="4" rx="2" fill="#eb6263"/></g>
+<g class="fade" style="animation-delay:0.32s"><rect x="28.0" y="240" width="11" height="11" rx="3" fill="#e76624"/><text class="t" x="46.0" y="250" font-size="13" font-weight="600">HTML</text><text class="t m s" x="392.0" y="250" font-size="11.5" text-anchor="end">21 110 · 3,8 %</text><rect x="46.0" y="256" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="256" width="22.2" height="4" rx="2" fill="#e76624"/></g>
+<g class="fade" style="animation-delay:0.35s"><rect x="28.0" y="270" width="11" height="11" rx="3" fill="#9887ef"/><text class="t" x="46.0" y="280" font-size="13" font-weight="600">TypeScript</text><text class="t m s" x="392.0" y="280" font-size="11.5" text-anchor="end">13 394 · 2,4 %</text><rect x="46.0" y="286" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="286" width="14.1" height="4" rx="2" fill="#9887ef"/></g>
+<g class="fade" style="animation-delay:0.38s"><rect x="28.0" y="300" width="11" height="11" rx="3" fill="#0aac23"/><text class="t" x="46.0" y="310" font-size="13" font-weight="600">JSX</text><text class="t m s" x="392.0" y="310" font-size="11.5" text-anchor="end">9 065 · 1,6 %</text><rect x="46.0" y="316" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="316" width="9.5" height="4" rx="2" fill="#0aac23"/></g>
+<g class="fade" style="animation-delay:0.41s"><rect x="28.0" y="330" width="11" height="11" rx="3" fill="#e24d8b"/><text class="t" x="46.0" y="340" font-size="13" font-weight="600">Shell</text><text class="t m s" x="392.0" y="340" font-size="11.5" text-anchor="end">7 932 · 1,4 %</text><rect x="46.0" y="346" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="346" width="8.3" height="4" rx="2" fill="#e24d8b"/></g>
+<g class="fade" style="animation-delay:0.44s"><rect x="28.0" y="360" width="11" height="11" rx="3" fill="#8a8a8a"/><text class="t" x="46.0" y="370" font-size="13" font-weight="600">SQL</text><text class="t m s" x="392.0" y="370" font-size="11.5" text-anchor="end">5 406 · 0,98 %</text><rect x="46.0" y="376" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="376" width="5.7" height="4" rx="2" fill="#8a8a8a"/></g>
+<g class="fade" style="animation-delay:0.47s"><rect x="28.0" y="390" width="11" height="11" rx="3" fill="#5c5c5c"/><text class="t" x="46.0" y="400" font-size="13" font-weight="600">Kotlin</text><text class="t m s" x="392.0" y="400" font-size="11.5" text-anchor="end">1 486 · 0,27 %</text><rect x="46.0" y="406" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="406" width="2.0" height="4" rx="2" fill="#5c5c5c"/></g>
+<g class="fade" style="animation-delay:0.50s"><rect x="28.0" y="420" width="11" height="11" rx="3" fill="#a8a8a8"/><text class="t" x="46.0" y="430" font-size="13" font-weight="600">BASH</text><text class="t m s" x="392.0" y="430" font-size="11.5" text-anchor="end">591 · 0,11 %</text><rect x="46.0" y="436" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="436" width="2.0" height="4" rx="2" fill="#a8a8a8"/></g>
+<g class="fade" style="animation-delay:0.53s"><rect x="28.0" y="450" width="11" height="11" rx="3" fill="#6f6f6f"/><text class="t" x="46.0" y="460" font-size="13" font-weight="600">Dockerfile</text><text class="t m s" x="392.0" y="460" font-size="11.5" text-anchor="end">559 · 0,10 %</text><rect x="46.0" y="466" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="466" width="2.0" height="4" rx="2" fill="#6f6f6f"/></g>
+<g class="fade" style="animation-delay:0.56s"><rect x="28.0" y="480" width="11" height="11" rx="3" fill="#8a8a8a"/><text class="t" x="46.0" y="490" font-size="13" font-weight="600">C++</text><text class="t m s" x="392.0" y="490" font-size="11.5" text-anchor="end">497 · 0,090 %</text><rect x="46.0" y="496" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="496" width="2.0" height="4" rx="2" fill="#8a8a8a"/></g>
+<g class="fade" style="animation-delay:0.59s"><rect x="28.0" y="510" width="11" height="11" rx="3" fill="#5c5c5c"/><text class="t" x="46.0" y="520" font-size="13" font-weight="600">Batch</text><text class="t m s" x="392.0" y="520" font-size="11.5" text-anchor="end">73 · 0,013 %</text><rect x="46.0" y="526" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="526" width="2.0" height="4" rx="2" fill="#5c5c5c"/></g>
+<g class="fade" style="animation-delay:0.62s"><rect x="28.0" y="540" width="11" height="11" rx="3" fill="#a8a8a8"/><text class="t" x="46.0" y="550" font-size="13" font-weight="600">Makefile</text><text class="t m s" x="392.0" y="550" font-size="11.5" text-anchor="end">65 · 0,012 %</text><rect x="46.0" y="556" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="556" width="2.0" height="4" rx="2" fill="#a8a8a8"/></g>
+<g class="fade" style="animation-delay:0.65s"><rect x="28.0" y="570" width="11" height="11" rx="3" fill="#6f6f6f"/><text class="t" x="46.0" y="580" font-size="13" font-weight="600">Vue</text><text class="t m s" x="392.0" y="580" font-size="11.5" text-anchor="end">32 · 0,0058 %</text><rect x="46.0" y="586" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="586" width="2.0" height="4" rx="2" fill="#6f6f6f"/></g>
+<g class="fade" style="animation-delay:0.68s"><rect x="28.0" y="600" width="11" height="11" rx="3" fill="#8a8a8a"/><text class="t" x="46.0" y="610" font-size="13" font-weight="600">CMake</text><text class="t m s" x="392.0" y="610" font-size="11.5" text-anchor="end">30 · 0,0054 %</text><rect x="46.0" y="616" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="616" width="2.0" height="4" rx="2" fill="#8a8a8a"/></g>
+<g class="fade" style="animation-delay:0.71s"><rect x="28.0" y="630" width="11" height="11" rx="3" fill="#5c5c5c"/><text class="t" x="46.0" y="640" font-size="13" font-weight="600">PowerShell</text><text class="t m s" x="392.0" y="640" font-size="11.5" text-anchor="end">25 · 0,0045 %</text><rect x="46.0" y="646" width="346.0" height="4" rx="2" fill="#262626"/><rect class="grow" x="46.0" y="646" width="2.0" height="4" rx="2" fill="#5c5c5c"/></g>
+<text class="t f" x="28" y="676" font-size="10.5">Tous les langages détectés, sans regroupement. Copies identiques (114),</text>
+<text class="t f" x="28" y="690" font-size="10.5">fichiers générés ou minifiés (10), dépendances et verrous exclus ; configuration</text>
+<text class="t f" x="28" y="704" font-size="10.5">et données : dossier 06.</text>
+<text class="t f" x="396" y="736" font-size="10.5" text-anchor="end">Actualisé le 10 déc. 2026 · statistiques agrégées</text>
+</svg>

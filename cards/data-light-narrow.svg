@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="844" viewBox="0 0 420 844" role="img" aria-labelledby="title desc">
+<title id="title">Ce que le code ne dit pas</title>
+<desc id="desc">Configuration et données hors code actif : Configuration maintenue 207 fichiers, 1,1 Mo; Données structurées maintenues 368 fichiers, 34,2 Mo; Données cartographiques 16 fichiers, 125 Mo; Données générées ou volumineuses 170 fichiers, 57,2 Mo; Dépendances embarquées 11 fichiers, 867 ko; Médias et ressources 451 fichiers, 101 Mo.</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#221c0f}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#4d4432} .f{fill:#6f6550} .a{fill:#8a6d18}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#8a6d18}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#8a6d18" stroke-width="1.2" opacity="0.08"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="418" height="842" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="419" height="843" rx="10" fill="#f8f4e9" stroke="#ddd2b8"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="420" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="420" y2="58" stroke="#ddd2b8"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 20 V6 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M6 824 V838 H20" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/><path d="M414 824 V838 H400" fill="none" stroke="#8a6d18" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 06 · CONFIGURATION ET DONNÉES</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">Ce que le code ne dit pas</text>
+<text class="t s" x="28" y="86" font-size="12">Hors code actif (552 k lignes) : rien n’y est ajouté.</text>
+<text class="t" x="28" y="120" font-size="13.5" font-weight="600">Configuration maintenue</text>
+<text class="t m s" x="28" y="137" font-size="11.5">207 fichiers · 1,1 Mo · 31 488 lignes</text>
+<rect x="28" y="146" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.00s" x="28" y="146" width="3.3" height="8" rx="4" fill="#8a6d18"/>
+<text class="t f" x="28" y="169" font-size="10.5">YAML (70 f., 391 ko, 9,3 k l.) · JSON (configuration) (50 f., 380 ko, 15 k l.) ·</text>
+<text class="t f" x="28" y="182.5" font-size="10.5">INI / CFG (48 f., 236 ko, 5 k l.) · Environnement (exemples) (22 f., 57,3 ko,</text>
+<text class="t f" x="28" y="196.0" font-size="10.5">950 l.) · Gabarits de configuration (2 f., 38,6 ko, 736 l.) · TOML (3 f., 12,1 ko,</text>
+<text class="t f" x="28" y="209.5" font-size="10.5">331 l.) · Gradle (4 f., 8,6 ko, 146 l.) · XML (configuration) (8 f., 4,6 ko, 68 l.)</text>
+<text class="t f" x="28" y="223.0" font-size="10.5">il y a un an : 18,5 ko</text>
+<text class="t" x="28" y="254.5" font-size="13.5" font-weight="600">Données structurées maintenues</text>
+<text class="t m s" x="28" y="271.5" font-size="11.5">368 fichiers · 34,2 Mo · 1 380 452 lignes</text>
+<rect x="28" y="280.5" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.06s" x="28" y="280.5" width="99.5" height="8" rx="4" fill="#8a6d18"/>
+<text class="t f" x="28" y="303.5" font-size="10.5">JSON (337 f., 32,9 Mo, 1,4 M l.) · CSV / TSV (26 f., 1,1 Mo, 14 k l.) · SQL</text>
+<text class="t f" x="28" y="317.0" font-size="10.5">(2 f., 223 ko, 5,2 k l.) · XML (3 f., 3,4 ko, 99 l.)</text>
+<text class="t f" x="28" y="330.5" font-size="10.5">il y a un an : 71,7 ko</text>
+<text class="t" x="28" y="362.0" font-size="13.5" font-weight="600">Données cartographiques</text>
+<text class="t m s" x="28" y="379.0" font-size="11.5">16 fichiers · 125 Mo</text>
+<rect x="28" y="388.0" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.12s" x="28" y="388.0" width="364.0" height="8" rx="4" fill="#8a6d18"/>
+<text class="t f" x="28" y="411.0" font-size="10.5">GeoJSON (14 f., 119 Mo) · NPZ (2 f., 6,3 Mo)</text>
+<text class="t f" x="28" y="424.5" font-size="10.5">il y a un an : 731 o</text>
+<text class="t" x="28" y="456.0" font-size="13.5" font-weight="600">Données générées ou volumineuses</text>
+<text class="t m s" x="28" y="473.0" font-size="11.5">170 fichiers · 57,2 Mo</text>
+<rect x="28" y="482.0" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.18s" x="28" y="482.0" width="166.4" height="8" rx="4" fill="#a39a84"/>
+<text class="t f" x="28" y="505.0" font-size="10.5">Résultats générés (116 f., 27,1 Mo) · JSON volumineux (20 f., 22,5 Mo) ·</text>
+<text class="t f" x="28" y="518.5" font-size="10.5">Sauvegardes (7 f., 5,9 Mo) · Code généré ou minifié (8 f., 851 ko) · Verrous de</text>
+<text class="t f" x="28" y="532.0" font-size="10.5">dépendances (12 f., 763 ko) · Fichiers générés (7 f., 69,4 ko)</text>
+<text class="t f" x="28" y="545.5" font-size="10.5">il y a un an : 2,8 Mo</text>
+<text class="t" x="28" y="577.0" font-size="13.5" font-weight="600">Dépendances embarquées</text>
+<text class="t m s" x="28" y="594.0" font-size="11.5">11 fichiers · 867 ko</text>
+<rect x="28" y="603.0" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.24s" x="28" y="603.0" width="3.0" height="8" rx="4" fill="#a39a84"/>
+<text class="t f" x="28" y="626.0" font-size="10.5">Dépendances (11 f., 867 ko)</text>
+<text class="t f" x="28" y="639.5" font-size="10.5">il y a un an : 12,2 ko</text>
+<text class="t" x="28" y="671.0" font-size="13.5" font-weight="600">Médias et ressources</text>
+<text class="t m s" x="28" y="688.0" font-size="11.5">451 fichiers · 101 Mo</text>
+<rect x="28" y="697.0" width="364" height="8" rx="4" fill="#e9e1cd"/><rect class="grow" style="animation-delay:0.30s" x="28" y="697.0" width="294.2" height="8" rx="4" fill="#a39a84"/>
+<text class="t f" x="28" y="720.0" font-size="10.5">Images (330 f., 88,2 Mo) · Vidéo (7 f., 7,8 Mo) · Images vectorielles (85 f.,</text>
+<text class="t f" x="28" y="733.5" font-size="10.5">2,4 Mo) · Polices (26 f., 1,8 Mo) · Audio (3 f., 1 Mo)</text>
+<text class="t f" x="28" y="747.0" font-size="10.5">il y a un an : 47 Mo</text>
+<text class="t f" x="28" y="778.5" font-size="10.5">Taille = octets du contenu suivi par git, chaque fichier identique compté une</text>
+<text class="t f" x="28" y="792.5" font-size="10.5">fois. Barres or : ce que l’équipe maintient ; gris : ce qui est produit, importé ou</text>
+<text class="t f" x="28" y="806.5" font-size="10.5">multimédia. f. = fichiers, l. = lignes non vides.</text>
+<text class="t f" x="396" y="828" font-size="10.5" text-anchor="end">Actualisé le 10 déc. 2026 · statistiques agrégées</text>
+</svg>
