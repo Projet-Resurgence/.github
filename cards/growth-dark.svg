@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="364" viewBox="0 0 840 364" role="img" aria-labelledby="title desc">
+<title id="title">L’écosystème, mois après mois</title>
+<desc id="desc">Évolution mensuelle des lignes de code actif depuis juil. 2025, empilée par langage ; aujourd'hui 648 559 lignes.</desc>
+<style>
+  .t{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;fill:#f0f0f0}
+  .m{font-variant-numeric:tabular-nums lining-nums}
+  .s{fill:#b0b0b0} .f{fill:#888888} .a{fill:#D5B654}
+  .k{font-family:ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Menlo, Consolas, monospace;font-size:11px;letter-spacing:2.2px;fill:#D5B654}
+  .grow{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
+  .rise{transform-box:fill-box;transform-origin:center bottom;animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .fade{animation:fade .8s ease-out both}
+  .draw{stroke-dasharray:4000;stroke-dashoffset:4000;animation:draw 1.8s ease-out .2s forwards}
+  @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  @media (prefers-reduced-motion:reduce){.grow,.rise,.fade,.draw{animation:none;stroke-dasharray:none;stroke-dashoffset:0}}
+</style>
+<defs>
+  <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <line x1="0" y1="0" x2="0" y2="9" stroke="#D5B654" stroke-width="1.2" opacity="0.06"/>
+  </pattern>
+  <clipPath id="card"><rect x="1" y="1" width="838" height="362" rx="10"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="839" height="363" rx="10" fill="#161616" stroke="#2d2d2d"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="840" height="58" fill="url(#hatch)"/>
+<line x1="0" y1="58" x2="840" y2="58" stroke="#2d2d2d"/></g>
+<path d="M6 20 V6 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M834 20 V6 H820" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M6 344 V358 H20" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/><path d="M834 344 V358 H820" fill="none" stroke="#D5B654" stroke-width="2" stroke-linecap="square"/>
+<text class="k" x="28" y="27">DOSSIER 02 · CROISSANCE</text>
+<text class="t" x="28" y="47" font-size="17" font-weight="600">L’écosystème, mois après mois</text>
+<rect x="70" y="70" width="11" height="11" rx="3" fill="#b8962e"/><text class="t s" x="87" y="80" font-size="11.5">Python</text>
+<rect x="134.27" y="70" width="11" height="11" rx="3" fill="#338ced"/><text class="t s" x="151.27" y="80" font-size="11.5">JavaScript</text>
+<rect x="218.09" y="70" width="11" height="11" rx="3" fill="#00a888"/><text class="t s" x="235.09" y="80" font-size="11.5">CSS</text>
+<rect x="269.48" y="70" width="11" height="11" rx="3" fill="#eb6263"/><text class="t s" x="286.48" y="80" font-size="11.5">TSX</text>
+<rect x="320.87" y="70" width="11" height="11" rx="3" fill="#e76624"/><text class="t s" x="337.87" y="80" font-size="11.5">HTML</text>
+<rect x="383.185" y="70" width="11" height="11" rx="3" fill="#9887ef"/><text class="t s" x="400.185" y="80" font-size="11.5">TypeScript</text>
+<rect x="467.005" y="70" width="11" height="11" rx="3" fill="#0aac23"/><text class="t s" x="484.005" y="80" font-size="11.5">JSX</text>
+<rect x="518.395" y="70" width="11" height="11" rx="3" fill="#e24d8b"/><text class="t s" x="535.395" y="80" font-size="11.5">Shell</text>
+<rect x="573.925" y="70" width="11" height="11" rx="3" fill="#5c5c5c"/><text class="t s" x="590.925" y="80" font-size="11.5">Autres langages</text>
+<line x1="70" x2="710" y1="304.0" y2="304.0" stroke="#262626"/><text class="t m f" x="62" y="308.0" font-size="10.5" text-anchor="end">0</text>
+<line x1="70" x2="710" y1="256.5" y2="256.5" stroke="#262626"/><text class="t m f" x="62" y="260.5" font-size="10.5" text-anchor="end">200 k</text>
+<line x1="70" x2="710" y1="209.0" y2="209.0" stroke="#262626"/><text class="t m f" x="62" y="213.0" font-size="10.5" text-anchor="end">400 k</text>
+<line x1="70" x2="710" y1="161.5" y2="161.5" stroke="#262626"/><text class="t m f" x="62" y="165.5" font-size="10.5" text-anchor="end">600 k</text>
+<line x1="70" x2="710" y1="114.0" y2="114.0" stroke="#262626"/><text class="t m f" x="62" y="118.0" font-size="10.5" text-anchor="end">800 k</text>
+<path class="fade" style="animation-delay:0.00s" d="M70.0,301.5 L107.6,299.8 L145.3,299.5 L182.9,296.6 L220.6,293.4 L258.2,292.5 L295.9,289.9 L333.5,285.3 L371.2,285.1 L408.8,284.1 L446.5,280.5 L484.1,277.8 L521.8,273.6 L559.4,264.7 L597.1,253.7 L634.7,245.7 L672.4,239.0 L710.0,210.4 L710.0,304.0 L672.4,304.0 L634.7,304.0 L597.1,304.0 L559.4,304.0 L521.8,304.0 L484.1,304.0 L446.5,304.0 L408.8,304.0 L371.2,304.0 L333.5,304.0 L295.9,304.0 L258.2,304.0 L220.6,304.0 L182.9,304.0 L145.3,304.0 L107.6,304.0 L70.0,304.0 Z" fill="#b8962e" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.05s" d="M70.0,301.4 L107.6,299.0 L145.3,298.4 L182.9,295.4 L220.6,291.7 L258.2,290.6 L295.9,288.0 L333.5,283.2 L371.2,283.0 L408.8,281.6 L446.5,275.9 L484.1,271.1 L521.8,263.9 L559.4,252.1 L597.1,235.2 L634.7,225.1 L672.4,212.5 L710.0,180.2 L710.0,210.4 L672.4,239.0 L634.7,245.7 L597.1,253.7 L559.4,264.7 L521.8,273.6 L484.1,277.8 L446.5,280.5 L408.8,284.1 L371.2,285.1 L333.5,285.3 L295.9,289.9 L258.2,292.5 L220.6,293.4 L182.9,296.6 L145.3,299.5 L107.6,299.8 L70.0,301.5 Z" fill="#338ced" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.10s" d="M70.0,301.3 L107.6,298.6 L145.3,296.9 L182.9,293.7 L220.6,289.6 L258.2,288.2 L295.9,285.6 L333.5,280.4 L371.2,280.2 L408.8,278.6 L446.5,272.2 L484.1,266.5 L521.8,257.9 L559.4,245.3 L597.1,226.6 L634.7,216.3 L672.4,203.6 L710.0,170.8 L710.0,180.2 L672.4,212.5 L634.7,225.1 L597.1,235.2 L559.4,252.1 L521.8,263.9 L484.1,271.1 L446.5,275.9 L408.8,281.6 L371.2,283.0 L333.5,283.2 L295.9,288.0 L258.2,290.6 L220.6,291.7 L182.9,295.4 L145.3,298.4 L107.6,299.0 L70.0,301.4 Z" fill="#00a888" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.15s" d="M70.0,301.3 L107.6,298.6 L145.3,296.9 L182.9,293.7 L220.6,289.6 L258.2,288.2 L295.9,285.6 L333.5,280.4 L371.2,280.2 L408.8,278.0 L446.5,271.1 L484.1,261.8 L521.8,252.3 L559.4,239.8 L597.1,221.0 L634.7,210.6 L672.4,197.9 L710.0,165.1 L710.0,170.8 L672.4,203.6 L634.7,216.3 L597.1,226.6 L559.4,245.3 L521.8,257.9 L484.1,266.5 L446.5,272.2 L408.8,278.6 L371.2,280.2 L333.5,280.4 L295.9,285.6 L258.2,288.2 L220.6,289.6 L182.9,293.7 L145.3,296.9 L107.6,298.6 L70.0,301.3 Z" fill="#eb6263" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.20s" d="M70.0,300.0 L107.6,298.3 L145.3,294.8 L182.9,291.3 L220.6,286.9 L258.2,284.8 L295.9,282.1 L333.5,276.6 L371.2,276.4 L408.8,274.1 L446.5,265.9 L484.1,256.7 L521.8,246.9 L559.4,233.4 L597.1,215.3 L634.7,204.9 L672.4,192.2 L710.0,159.8 L710.0,165.1 L672.4,197.9 L634.7,210.6 L597.1,221.0 L559.4,239.8 L521.8,252.3 L484.1,261.8 L446.5,271.1 L408.8,278.0 L371.2,280.2 L333.5,280.4 L295.9,285.6 L258.2,288.2 L220.6,289.6 L182.9,293.7 L145.3,296.9 L107.6,298.6 L70.0,301.3 Z" fill="#e76624" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.25s" d="M70.0,300.0 L107.6,298.3 L145.3,294.8 L182.9,291.3 L220.6,286.9 L258.2,284.8 L295.9,282.1 L333.5,276.6 L371.2,276.4 L408.8,273.8 L446.5,265.4 L484.1,254.6 L521.8,243.9 L559.4,230.5 L597.1,212.4 L634.7,201.8 L672.4,189.0 L710.0,156.6 L710.0,159.8 L672.4,192.2 L634.7,204.9 L597.1,215.3 L559.4,233.4 L521.8,246.9 L484.1,256.7 L446.5,265.9 L408.8,274.1 L371.2,276.4 L333.5,276.6 L295.9,282.1 L258.2,284.8 L220.6,286.9 L182.9,291.3 L145.3,294.8 L107.6,298.3 L70.0,300.0 Z" fill="#9887ef" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.30s" d="M70.0,300.0 L107.6,298.3 L145.3,294.8 L182.9,291.3 L220.6,286.7 L258.2,284.4 L295.9,281.7 L333.5,276.2 L371.2,276.0 L408.8,273.3 L446.5,264.9 L484.1,254.1 L521.8,242.2 L559.4,228.7 L597.1,210.2 L634.7,199.6 L672.4,186.9 L710.0,154.4 L710.0,156.6 L672.4,189.0 L634.7,201.8 L597.1,212.4 L559.4,230.5 L521.8,243.9 L484.1,254.6 L446.5,265.4 L408.8,273.8 L371.2,276.4 L333.5,276.6 L295.9,282.1 L258.2,284.8 L220.6,286.9 L182.9,291.3 L145.3,294.8 L107.6,298.3 L70.0,300.0 Z" fill="#0aac23" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.35s" d="M70.0,300.0 L107.6,298.0 L145.3,294.5 L182.9,291.0 L220.6,286.3 L258.2,284.0 L295.9,281.3 L333.5,275.6 L371.2,275.4 L408.8,272.6 L446.5,264.0 L484.1,253.1 L521.8,241.1 L559.4,227.6 L597.1,208.6 L634.7,197.9 L672.4,185.1 L710.0,152.3 L710.0,154.4 L672.4,186.9 L634.7,199.6 L597.1,210.2 L559.4,228.7 L521.8,242.2 L484.1,254.1 L446.5,264.9 L408.8,273.3 L371.2,276.0 L333.5,276.2 L295.9,281.7 L258.2,284.4 L220.6,286.7 L182.9,291.3 L145.3,294.8 L107.6,298.3 L70.0,300.0 Z" fill="#e24d8b" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="fade" style="animation-delay:0.40s" d="M70.0,300.0 L107.6,297.9 L145.3,294.5 L182.9,290.8 L220.6,286.0 L258.2,283.7 L295.9,280.6 L333.5,274.9 L371.2,274.7 L408.8,271.9 L446.5,263.2 L484.1,252.2 L521.8,240.3 L559.4,226.1 L597.1,206.9 L634.7,196.1 L672.4,183.1 L710.0,150.0 L710.0,152.3 L672.4,185.1 L634.7,197.9 L597.1,208.6 L559.4,227.6 L521.8,241.1 L484.1,253.1 L446.5,264.0 L408.8,272.6 L371.2,275.4 L333.5,275.6 L295.9,281.3 L258.2,284.0 L220.6,286.3 L182.9,291.0 L145.3,294.5 L107.6,298.0 L70.0,300.0 Z" fill="#5c5c5c" stroke="#161616" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="70.0,300.0 107.6,297.9 145.3,294.5 182.9,290.8 220.6,286.0 258.2,283.7 295.9,280.6 333.5,274.9 371.2,274.7 408.8,271.9 446.5,263.2 484.1,252.2 521.8,240.3 559.4,226.1 597.1,206.9 634.7,196.1 672.4,183.1 710.0,150.0" fill="none" stroke="#f0f0f0" stroke-width="2" stroke-linejoin="round" class="draw"/><circle cx="710.0" cy="150.0" r="4.5" fill="#f0f0f0" stroke="#161616" stroke-width="2"/><text class="t m" x="710.0" y="138.0" font-size="13" font-weight="700" text-anchor="middle">649 k</text>
+<text class="t f" x="70.0" y="322" font-size="10.5" text-anchor="start">juil. 2025</text>
+<text class="t f" x="145.3" y="322" font-size="10.5" text-anchor="middle">sept.</text>
+<text class="t f" x="220.6" y="322" font-size="10.5" text-anchor="middle">nov.</text>
+<text class="t f" x="295.9" y="322" font-size="10.5" text-anchor="middle">janv. 2026</text>
+<text class="t f" x="371.2" y="322" font-size="10.5" text-anchor="middle">mars</text>
+<text class="t f" x="446.5" y="322" font-size="10.5" text-anchor="middle">mai</text>
+<text class="t f" x="521.8" y="322" font-size="10.5" text-anchor="middle">juil.</text>
+<text class="t f" x="597.1" y="322" font-size="10.5" text-anchor="middle">sept.</text>
+<text class="t f" x="710.0" y="322" font-size="10.5" text-anchor="end">déc.</text>
+<line x1="714" x2="722" y1="257.2" y2="257.2" stroke="#888888"/><text class="t s" x="726" y="261.2" font-size="11">Python</text>
+<line x1="714" x2="722" y1="195.3" y2="195.3" stroke="#888888"/><text class="t s" x="726" y="199.3" font-size="11">JavaScript</text>
+<text class="t f" x="816" y="348" font-size="10.5" text-anchor="end">Actualisé le 26 déc. 2026 · statistiques agrégées</text>
+</svg>
